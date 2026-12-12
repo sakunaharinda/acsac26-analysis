@@ -162,13 +162,6 @@ button.bar:hover, .bar[aria-pressed="true"] { color: var(--accent); }
 .button.secondary:hover { background: var(--raised); }
 .button-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 
-.map { display: block; width: 100%; aspect-ratio: 1.6; overflow: visible; stroke: none; }
-.map circle { cursor: default; stroke: var(--surface); stroke-width: 1.5; transition: opacity 160ms var(--ease); }
-.map circle:hover, .map circle:focus { stroke: var(--ink); stroke-width: 2; }
-.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 16px; }
-.legend button { display: flex; align-items: center; gap: 8px; padding: 4px 0; border: 0; background: transparent; color: var(--body); font-size: 13px; text-align: left; }
-.legend button:hover { color: var(--accent); }
-.swatch { display: inline-block; flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; }
 .theme-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
 .theme-item { padding: 24px 0; border-bottom: 1px solid var(--line); }
 .theme-item h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }

@@ -4,7 +4,7 @@ User-approved refinement: precise, quiet, scholarly. Inherit the portfolio's Man
 
 ## Surface rules
 
-This is an operating and reading tool for paper review. Use compact factual view titles, generous reading line-height, and a 4px spacing scale. Normal UI weights are 400–500, with 600 reserved for emphasis. Main data panels lead; supporting panels are narrower. Counts are plain tabular metadata, not colored badges. Categorical map colors encode actual themes; word-cloud color only establishes emphasis.
+This is an operating and reading tool for paper review. Use compact factual view titles, generous reading line-height, and a 4px spacing scale. Normal UI weights are 400–500, with 600 reserved for emphasis. Main data panels lead; supporting panels are narrower. Counts are plain tabular metadata, not colored badges. Word-cloud color only establishes emphasis.
 
 Navigation retains the portfolio's glass material in a compact 64px header. Narrow screens use an explicit collapsible menu. Forms use 44px controls, consistent 8px radii, visible focus, and clear selection/reset behavior. The main reading body is 16px; captions and secondary roles stay readable and may wrap.
 
@@ -18,7 +18,7 @@ Explicit collection, focus, search, concept, keyword, and cluster filters inters
 
 Agentic AI and Agent security use the research workbook's category taxonomy for coverage bars and a default Research categories cloud, with a separate Source keywords cloud mode. The overview also offers Agentic categories. Labels are clickable analysis filters, with plain text clear controls; they are not paper badges. Captions distinguish analytical coverage from author-supplied keywords and from claims of implemented mechanisms.
 
-Navigation includes Overview, Themes, Agentic AI, and Agent security. Research agenda and Papers routes are removed. Show aggregate analysis without individual paper lists, representative titles, map title tooltips, or tag badges. Applied filters remain as plain text clear controls. The standalone report follows the same aggregate-only scope.
+Navigation includes Overview, Agentic AI, and Agent security. Themes, Research agenda, and Papers routes are removed. Show aggregate analysis without individual paper lists, representative titles, map title tooltips, or tag badges. Applied filters remain as plain text clear controls. The standalone report follows the same aggregate-only scope.
 
 ## Verification
 

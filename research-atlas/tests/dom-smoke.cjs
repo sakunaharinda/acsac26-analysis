@@ -87,16 +87,18 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  assert.equal(t.filtered().length,12);
  t.clearFilters();
  w.location.hash='themes';await tick();t.clearFilters();
- assert.equal(w.document.querySelectorAll('#map circle').length,213);
- venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
- assert.equal(w.document.querySelectorAll('#map circle').length,98);
- click('#reset');
- click('[data-theme-id="0"]');assert.equal(t.filtered().length,22);assert(w.document.querySelector('[data-clear="theme"]'));
+ assert.match(w.document.querySelector('#page-title').textContent,/ACSAC 2026 research landscape/);
+ assert.equal(w.document.querySelector('a[href="#themes"], #map, #legend'),null);
+ // Validate retained cluster-ID handling independently of the removed view.
+ const selectCluster=(attribute,id)=>{
+  const button=w.document.createElement('button');button.setAttribute(attribute,String(id));
+  w.document.body.append(button);button.click();button.remove();
+ };
+ selectCluster('data-theme-id',0);assert.equal(t.filtered().length,22);
  click('[data-clear="theme"]');assert.equal(t.filtered().length,213);
- click('[data-topic-id="0"]');assert.equal(t.filtered().length,43);
- assert(w.document.querySelector('[data-clear="topic"]'),'Topic zero has no clear control');
+ selectCluster('data-topic-id',0);assert.equal(t.filtered().length,43);
  click('[data-clear="topic"]');assert.equal(t.filtered().length,213);
- click('[data-topic-id="-1"]');assert.equal(t.filtered().length,41);
+ selectCluster('data-topic-id',-1);assert.equal(t.filtered().length,41);
  click('[data-clear="topic"]');assert.equal(t.filtered().length,213);
  w.location.hash='overview';await tick();
  click('[data-intersection="LLMs|Security evaluation"]');
@@ -151,7 +153,7 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
   assert.equal(w.document.querySelector('a[href="#quality"]'),null);
   assert.equal(w.document.querySelector('[data-paper], [data-paper-id], [data-copydoi], [data-auditfilter]'),null);
   assert.equal(w.document.querySelector('.paper-list, .paper-row, .paper-title, .paper-tags, .tag, .chip, .term-list, .opportunity'),null);
-  assert.equal(w.document.querySelector('a[href="#papers"], a[href="#directions"]'),null);
+  assert.equal(w.document.querySelector('a[href="#papers"], a[href="#directions"], a[href="#themes"], #map, #legend'),null);
   assert(!/unclassified|research agenda|representative papers|view all papers/i.test(w.document.querySelector('#app').textContent));
   const text=w.document.querySelector('#view').textContent;
   for(const paper of atlas.papers) assert(!text.includes(paper.title),`Paper title remains visible: ${paper.title}`);
@@ -162,12 +164,12 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
    assert(!link.getAttribute('href').includes('audit.json'),'An audit download remains');
   }
  };
- for(const route of ['overview','themes','agentic','security','method']){
+ for(const route of ['overview','agentic','security','method']){
   w.location.hash=route;await tick();assertRemovedControls();
  }
  assert.match(w.document.querySelector('#view').textContent,/BERTopic configurations/);
  assert(w.document.querySelector('#filter-section').hidden);
- for(const route of ['quality','directions','papers']){
+ for(const route of ['quality','directions','papers','themes']){
   w.location.hash=route;await tick();
   assert.match(w.document.querySelector('#page-title').textContent,/ACSAC 2026 research landscape/,'Removed route did not fall back to overview');
   assertRemovedControls();
