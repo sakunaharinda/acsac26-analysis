@@ -1,5 +1,5 @@
 /* DOM integration checks, without launching or controlling a browser.
-   Canvas metrics and dialog methods are stubbed; this is not visual QA. */
+   Canvas metrics are stubbed; this is not visual QA. */
 const {JSDOM}=require('jsdom');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -19,8 +19,6 @@ w.matchMedia=()=>({matches:false,addEventListener(){}});
 w.scrollTo=()=>{};
 Object.defineProperty(w.document,'fonts',{value:{ready:Promise.resolve()}});
 w.HTMLCanvasElement.prototype.getContext=function(){return {font:'',measureText(text){const size=Number(this.font.match(/([\d.]+)px/)?.[1]||20);return {width:text.length*size*.56}}}};
-w.HTMLDialogElement.prototype.showModal=function(){this.open=true};
-w.HTMLDialogElement.prototype.close=function(){this.open=false};
 w.fetch=async url=>{const resolved=new URL(url,w.location.href);assert(resolved.pathname.startsWith(basePath),'Fetch escaped deployment base path');const relative=resolved.pathname.slice(basePath.length);return {ok:true,status:200,json:async()=>JSON.parse(fs.readFileSync(path.join(app,'dist',relative),'utf8'))}};
 let downloadedBlob;
 w.URL.createObjectURL=blob=>{downloadedBlob=blob;return 'blob:atlas-selection'};
@@ -77,8 +75,8 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
  assert.equal(w.document.querySelectorAll('#map circle').length,98);
  const selectedIds=new Set(t.filtered().map(p=>p.id));
- for(const node of w.document.querySelectorAll('.theme-list [data-paper]')){
-  assert(selectedIds.has(node.dataset.paper),'Theme representative escaped the collection filter');
+ for(const node of w.document.querySelectorAll('.theme-list [data-paper-id]')){
+  assert(selectedIds.has(node.dataset.paperId),'Theme representative escaped the collection filter');
  }
  click('#reset');
  click('[data-theme-id="0"]');assert.equal(t.filtered().length,22);assert(w.document.querySelector('[data-clear="theme"]'));
@@ -102,19 +100,31 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
   click(selector);assert.equal(t.filtered().length,213,`Click affected filtering: ${selector}`);
  }
  assert.equal(w.document.documentElement.dataset.theme,rootTheme);
- const paperId='5YfwnbtPhvQsWAmDAj3JQL';
- // Paper dialogs also work from evidence links outside the visible paper list.
- w.location.hash='security';await tick();click(`[data-paper="${paperId}"]`);
- assert(w.document.querySelector('#paper-dialog').open);
- assert.match(w.document.querySelector('#paper-dialog-title').textContent,/Agents of Chaos/);
- const sourceURL=w.document.querySelector('#paper-detail .button[href]').getAttribute('href');
- assert(sourceURL.startsWith(new URL(testURL).hostname==='127.0.0.1'?'/source-pdfs/':'https://doi.org/'));
- for(const node of w.document.querySelectorAll('link[href],script[src]')){const value=node.getAttribute('href')||node.getAttribute('src');assert(new URL(value,w.location.href).pathname.startsWith(basePath),'Asset escaped deployment base path');}
- click('#close-dialog');assert(!w.document.querySelector('#paper-dialog').open);
+ // Removed site controls must stay absent on every view.
+ const assertRemovedControls=()=>{
+  assert.equal(w.document.querySelector('#paper-dialog'),null);
+  assert.equal(w.document.querySelector('a[href="#quality"]'),null);
+  assert.equal(w.document.querySelector('[data-paper], [data-copydoi], [data-auditfilter]'),null);
+  assert(!/read details|data audit|data quality/i.test(w.document.querySelector('#app').textContent));
+  for(const link of w.document.querySelectorAll('#app a[href]')){
+   assert(!/^https?:/i.test(link.getAttribute('href')),'An outbound source link remains');
+   assert(!link.getAttribute('href').includes('audit.json'),'An audit download remains');
+  }
+ };
+ for(const route of ['overview','themes','agentic','security','directions','papers','method']){
+  w.location.hash=route;await tick();assertRemovedControls();
+ }
+ assert.match(w.document.querySelector('#view').textContent,/BERTopic configurations/);
  w.location.hash='directions';await tick();assert.equal(w.document.querySelectorAll('.opportunity').length,6);
  assert(w.document.querySelector('#filter-section').hidden);
- w.location.hash='quality';await tick();await tick();assert.match(w.document.querySelector('#audit-rows').textContent,/Mar Llambí-Morillas/);
- w.location.hash='method';await tick();assert.match(w.document.querySelector('#view').textContent,/BERTopic configurations/);
+ w.location.hash='quality';await tick();
+ assert.match(w.document.querySelector('#page-title').textContent,/ACSAC 2026 research landscape/,'Removed audit route did not fall back to overview');
+ assertRemovedControls();
+ for(const node of w.document.querySelectorAll('link[href],script[src]')){const value=node.getAttribute('href')||node.getAttribute('src');assert(new URL(value,w.location.href).pathname.startsWith(basePath),'Asset escaped deployment base path');}
+ const report=new JSDOM(fs.readFileSync(path.join(app,'dist/report.html'),'utf8'));
+ assert.equal(report.window.document.querySelectorAll('a[href^="http"], a[href*="audit.json"]').length,0,'Report retained source/audit links');
+ assert(!/What was verified/.test(report.window.document.body.textContent));
+ report.window.close();
  w.location.hash='papers';await tick();t.clearFilters();
  const search=w.document.querySelector('#search');search.value='zzzz_no_such_paper';search.dispatchEvent(new w.Event('input'));await new Promise(r=>setTimeout(r,210));assert.equal(t.filtered().length,0);assert(w.document.querySelector('.empty'));
  t.clearFilters();click('[data-next]');assert.match(w.document.querySelector('.pagination').textContent,/16–30 of 213/);
@@ -128,7 +138,7 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  await new Promise(r=>setTimeout(r,210));assert.equal(t.filtered().length,213);
  click('#theme-toggle');assert.equal(w.document.documentElement.dataset.theme,'dark');
  console.log('URL:',testURL);
- console.log('DOM checks passed: ordinary clicks, color/semantic theme separation, filter intersections, view scope, selection handoff, exported rows, theme representatives, normalized search, reset, menu state, dialogs, numeric topic IDs, and pagination.');
+ console.log('DOM checks passed: ordinary clicks, color/semantic theme separation, filter intersections, view scope, selection handoff, exported rows, theme representatives, normalized search, reset, menu state, numeric topic IDs, pagination, and absence of removed audit/detail/source controls.');
  console.log('Scope: simulated DOM only; layout, canvas typography, and real-browser accessibility were not verified.');
  w.close();
 })().catch(error=>{console.error(error);process.exitCode=1;w.close()});

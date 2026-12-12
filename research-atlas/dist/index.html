@@ -8,7 +8,7 @@
   <title>ACSAC Research Atlas</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>try{const t=localStorage.getItem('atlas-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
-  <link rel="stylesheet" href="style.css?v=ae62eeeb053f">
+  <link rel="stylesheet" href="style.css?v=9cb817cc9556">
 </head>
 <body>
   <a class="skip" href="#main">Skip to analysis</a>
@@ -23,16 +23,15 @@
   <main id="main" tabindex="-1">
     <div id="loading" class="loading"><h1>Opening the research atlas…</h1><p>Loading verified papers and analysis.</p></div>
     <div id="app" hidden>
-      <section class="intro"><div><h1 id="page-title">ACSAC 2026 research landscape</h1><p id="page-description">Explore concepts, source keywords, and themes across the main conference and workshops</p></div><a class="audit-link" href="#quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 12 3 3 5-6M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/></svg><span>Data audit<span>213 papers checked</span></span></a></section>
+      <section class="intro"><div><h1 id="page-title">ACSAC 2026 research landscape</h1><p id="page-description">Explore concepts, source keywords, and themes across the main conference and workshops</p></div></section>
       <section id="filter-section" class="filter-section" aria-label="Filter the paper collection">
         <div class="filters"><label>Collection<select id="venue"><option value="all">Main + workshops</option><option>Main conference</option><option>Workshops</option></select></label><label>Focus<select id="scope"><option value="all">All research</option><option value="agentic">Agentic AI</option><option value="security">Security of agents</option><option value="application">Agents for cybersecurity</option><option value="other">Other autonomous systems</option></select></label><label class="search-label">Search<input id="search" type="search" placeholder="Title, author, keyword" autocomplete="off" aria-label="Search titles, abstracts, authors, keywords, and concepts"></label><button id="reset" class="text-button">Reset filters</button></div>
         <div class="filter-context"><span id="result-count" role="status" aria-live="polite"></span><div id="active-filters"></div><button id="export-filtered" class="text-button">Export selection</button></div>
       </section>
       <div id="view"></div>
-      <footer><span>ACSAC Research Atlas · Main conference & workshops · 2026</span><div><a href="#quality">Data quality</a><a href="#method">Methods & sources</a><a href="report.html" target="_blank">Analysis report</a><a href="data/papers-verified.csv" download>Verified CSV</a></div></footer>
+      <footer><span>ACSAC Research Atlas · Main conference & workshops · 2026</span><div><a href="#method">Methods</a><a href="report.html" target="_blank">Analysis report</a><a href="data/papers-verified.csv" download>Download CSV</a></div></footer>
     </div>
   </main>
-  <dialog id="paper-dialog" aria-labelledby="paper-dialog-title"><div class="dialog-toolbar"><span>Paper details</span><button id="close-dialog" class="icon-button" aria-label="Close paper details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div id="paper-detail"></div></dialog>
-  <script type="module" src="app.js?v=8f267ef09feb"></script>
+  <script type="module" src="app.js?v=607a1526a48e"></script>
 </body>
 </html>

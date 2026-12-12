@@ -110,9 +110,6 @@ main, .header { width: min(1440px, calc(100% - 64px)); margin-inline: auto; }
 .intro { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 40px 0 24px; }
 h1 { margin: 0 0 8px; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.25; font-weight: 500; letter-spacing: -.02em; text-wrap: balance; }
 .intro p { max-width: 76ch; margin: 0; color: var(--body); font-size: 16px; }
-.audit-link { display: flex; align-items: center; gap: 12px; flex-shrink: 0; color: var(--body); font-size: 14px; font-weight: 500; }
-.audit-link svg { width: 20px; height: 20px; color: var(--muted); }
-.audit-link span span { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 4px; }
 
 .filter-section { margin: 0 0 24px; }
 .filters { display: flex; align-items: flex-end; gap: 16px; padding: 16px 0; border-block: 1px solid var(--line); }
@@ -161,13 +158,11 @@ button.bar:hover, .bar[aria-pressed="true"] { color: var(--accent); }
 .insight h3 { font-size: 16px; }
 .insight p { margin: 0; color: var(--body); font-size: 14px; }
 .paper-list { display: flex; flex-direction: column; }
-.paper-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.paper-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line); }
 .paper-row:first-child { padding-top: 0; }
 .paper-title { display: inline; padding: 0; border: 0; background: none; color: var(--ink); font-size: 16px; font-weight: 500; line-height: 1.6; text-align: left; }
-.paper-title:hover { color: var(--accent); }
 .paper-meta { margin: 8px 0; color: var(--muted); font-size: 13px; }
 .paper-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-.paper-actions { display: flex; align-items: flex-start; gap: 16px; font-size: 14px; white-space: nowrap; }
 .paper-abstract { margin: 12px 0 0; color: var(--body); font-size: 15px; line-height: 1.7; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1px solid transparent; border-radius: 8px; background: var(--accent); color: var(--button-text); font-size: 14px; font-weight: 500; white-space: nowrap; }
 .button:hover { background: var(--accent-hover); text-decoration: none; }
@@ -176,7 +171,7 @@ button.bar:hover, .bar[aria-pressed="true"] { color: var(--accent); }
 .button-row, .download-list { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 
 .map { display: block; width: 100%; aspect-ratio: 1.6; overflow: visible; stroke: none; }
-.map circle { cursor: pointer; stroke: var(--surface); stroke-width: 1.5; transition: opacity 160ms var(--ease); }
+.map circle { cursor: default; stroke: var(--surface); stroke-width: 1.5; transition: opacity 160ms var(--ease); }
 .map circle:hover, .map circle:focus { stroke: var(--ink); stroke-width: 2; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 16px; }
 .legend button { display: flex; align-items: center; gap: 8px; padding: 4px 0; border: 0; background: transparent; color: var(--body); font-size: 13px; text-align: left; }
@@ -230,8 +225,6 @@ button.bar:hover, .bar[aria-pressed="true"] { color: var(--accent); }
 .sources { display: flex; flex-direction: column; gap: 24px; }
 .source-row { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
 .source-row p { margin-top: 8px; color: var(--body); font-size: 15px; }
-.source-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
-.source-links a { font-size: 13px; }
 .quote { padding: 16px; border-radius: 8px; background: var(--page); color: var(--body); font-size: 14px; line-height: 1.8; white-space: pre-line; }
 .pagination { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 24px; color: var(--muted); font-size: 14px; }
 .empty { padding: 48px 24px; text-align: center; color: var(--body); }
@@ -239,13 +232,6 @@ button.bar:hover, .bar[aria-pressed="true"] { color: var(--accent); }
 
 footer { display: flex; justify-content: space-between; gap: 24px; padding: 24px 0 32px; margin-top: 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 footer div { display: flex; flex-wrap: wrap; gap: 16px 24px; }
-dialog { width: calc(100% - 32px); max-width: 880px; max-height: 90dvh; padding: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--ink); box-shadow: 0 24px 80px rgba(0, 0, 0, .2); }
-dialog::backdrop { background: rgba(27, 23, 25, .5); }
-.dialog-toolbar { display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 2; padding: 8px 24px; background: var(--surface); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; }
-#paper-detail { padding: 32px; }
-#paper-dialog-title { font-size: 26px; line-height: 1.4; }
-.detail-author { color: var(--body); font-size: 14px; }
-.detail-abstract { color: var(--body); font-size: 16px; line-height: 1.8; }
 .loading { padding: 64px 0; }
 .loading h1 { font-size: 28px; }
 code { padding: 2px 4px; border-radius: 4px; background: var(--raised); font-size: 12px; overflow-wrap: anywhere; }
@@ -289,8 +275,6 @@ button, a { transition: color 160ms var(--ease), background-color 160ms var(--ea
   .intro { display: block; padding: 24px 0; }
   .intro h1 { font-size: 28px; }
   .intro p { font-size: 15px; }
-  .audit-link { display: inline-flex; margin-top: 16px; }
-  .audit-link span span { display: inline; margin-left: 8px; }
   .filters { gap: 12px; }
   .filters label { min-width: 0; font-size: 12px; }
   .filters input, .filters select { font-size: 13px; }
@@ -315,8 +299,6 @@ button, a { transition: color 160ms var(--ease), background-color 160ms var(--ea
   .opportunity summary { font-size: 18px; }
   .pagination { gap: 8px; font-size: 12px; }
   .pagination .button { padding-inline: 12px; font-size: 12px; }
-  #paper-detail { padding: 24px 16px; }
-  #paper-dialog-title { font-size: 22px; }
   footer { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -333,5 +315,4 @@ button, a { transition: color 160ms var(--ease), background-color 160ms var(--ea
   .panel, details { break-inside: avoid; }
   .grid { gap: 16px; }
   .panel { padding: 16px; }
-  .audit-link { display: none; }
 }
