@@ -26,6 +26,7 @@ from scipy.cluster.hierarchy import linkage,to_tree
 from scipy.spatial.distance import pdist
 from audit import run as audit
 from embed import run as embed
+from research_categories import annotate_research_categories, taxonomy_summary, category_clouds, category_report, stamp_assets
 
 CONCEPTS={
  'LLMs':r'\b(?:llms?|large language models?)\b',
@@ -91,7 +92,7 @@ def annotate(p):
     p['agent_security']=p['agentic'] and p['security_role'] in ('Security of agents','Both')
     p['classification_note']='Analyst-coded scope from title/abstract with targeted full-paper review; broad mentions alone do not establish an agent implementation.'
     p['normalized_keywords']=sorted({canonical(k) for k in p['keywords']})
-    return p
+    return annotate_research_categories(p)
 
 
 def phrase_labels(docs,labels):
@@ -195,12 +196,13 @@ def run():
             wc.to_file(str(APP/f'dist/assets/wordcloud-{name}.png'))
             # HTML word placement reuses this deterministic, non-overlapping layout.
             artifacts[name]=[{'text':word,'frequency':freq[word],'font_size':int(size),'y':int(position[0]),'x':int(position[1]),'vertical':orientation is not None} for (word,frequency),size,position,orientation,color in wc.layout_]
+    artifacts.update(category_clouds(papers, APP))
     tree=to_tree(linkage(embeddings,method='ward'))
     def serialize(node):
         return {'paper':papers[node.id]['id']} if node.is_leaf() else {'distance':round(node.dist,5),'count':node.count,'children':[serialize(node.left),serialize(node.right)]}
     research=json.loads((APP/'analysis/research.json').read_text())
     versions={name:importlib.metadata.version(name) for name in ['bertopic','sentence-transformers','scikit-learn','umap-learn','hdbscan','numpy','wordcloud']}
-    output={'papers':papers,'topics':topics,'themes':themes,'concepts':dict(counts.most_common()),'keywords':dict(keyword_counts.most_common()),
+    output={'papers':papers,'topics':topics,'themes':themes,'concepts':dict(counts.most_common()),'keywords':dict(keyword_counts.most_common()),'research_taxonomy':taxonomy_summary(papers),
       'clouds':artifacts,'method':method,'hierarchy_method':{'algorithm':'Ward agglomerative clustering on original L2-normalized embeddings; cosine silhouette used to compare cuts','selected_k':k,'candidates':candidates,'perturbation_sensitivity':resamples,'note':'Theme and topic names are top terms, not ground-truth classes. Two-dimensional proximity is illustrative. Topics are exclusive; concept tags overlap.'},
       'nmf_topics':nmf_topics,'baseline_agreement':float(adjusted_rand_score(labels,weights.argmax(axis=1))),
       'embedding':json.loads((APP/'cache/embeddings.json').read_text()),'versions':versions,'audit':{key:value for key,value in audit_result.items() if key not in ['changes','excluded']},'research':research,
@@ -211,8 +213,8 @@ def run():
     (APP/'dist/data/hierarchy.json').write_text(json.dumps(serialize(tree)))
     (APP/'dist/data/research.json').write_text(json.dumps(research,ensure_ascii=False,indent=2))
     with (APP/'dist/data/topics.csv').open('w',newline='') as f:
-        w=csv.writer(f);w.writerow(['Paper ID','Title','BERTopic topic','Higher theme','Agentic AI','Agentic AI security','Role','Concepts'])
-        for p in papers:w.writerow([p['id'],p['title'],p['topic'],p['theme'],p['agentic'],p['agent_security'],p['security_role'],'; '.join(p['concepts'])])
+        w=csv.writer(f,lineterminator='\n');w.writerow(['Paper ID','Title','BERTopic topic','Higher theme','Agentic AI','Agentic AI security','Role','Concepts','Research categories'])
+        for p in papers:w.writerow([p['id'],p['title'],p['topic'],p['theme'],p['agentic'],p['agent_security'],p['security_role'],'; '.join(p['concepts']),'; '.join(p['research_categories'])])
     (APP/'requirements.lock.txt').write_text('\n'.join(f'{name}=={version}' for name,version in sorted(versions.items()))+'\n')
     # Standalone readable analysis, separate from the interactive interface.
     from html import escape as e
@@ -223,6 +225,7 @@ def run():
     report.append(f'<p>BERTopic identifies {len([t for t in topics if t["id"]>=0])} finer topics and leaves {sum(labels==-1)} outliers. Original-space cosine silhouette is {method["selected"]["silhouette_cosine_original"]:.3f}; overlap is substantial. Hierarchical Ward clustering yields {k} broader groups among tested cuts. These are exploratory partitions, not a definitive taxonomy.</p><ul>')
     report.extend(f'<li>{e(t["label"])}: {t["count"]} papers.</li>' for t in themes)
     report.append(f'</ul><h2>Agentic AI and its security</h2><p>The analyst-coded LLM-agent cohort contains {sum(p["agentic"] for p in papers)} papers; {sum(p["agent_security"] for p in papers)} address security of agents. Other autonomous/RL systems are separate. Application papers cover repair, threat intelligence, protocol exploration, and adversary emulation. Agent-security studies address authority, hostile inputs, tools, memory, evidence, and recovery. A mention of a concept is not evidence of an implemented contribution.</p>')
+    report.append(category_report(papers))
     s=research['sok']
     report.append(f'<h2>Wider agent-security literature</h2><p>A separate SoK corpus reviews 98 sources through July 2026, with 284 atomic attacks and 660 attack–safeguard relationships. Tool/MCP attacks lead by attack count; prompt injection leads by paper coverage. Of the relationships, 382 are unassessed; only 32 of 278 assessed relationships receive strong coverage. These are SoK literature counts, not conference totals or real-world incidence estimates. See PDF pp. 6–11.</p>')
     report.append('<h2>Security research concerns</h2><p>Authentic evidence can still be semantically wrong. Request approval must be compared with the actual committed effect. Recovery needs independent ground truth for retained knowledge and benign utility. Evaluation must distinguish missing evidence from a clean execution.</p></section><footer>ACSAC Research Atlas · Research analysis</footer></main></html>')
@@ -232,6 +235,7 @@ def run():
     theme_version=hashlib.sha256((APP/'dist/theme.js').read_bytes()).hexdigest()[:12]
     stylesheet_version=hashlib.sha256((APP/'dist/style.css').read_bytes()).hexdigest()[:12]
     (APP/'dist/report.html').write_text(''.join(report).replace('href="style.css"',f'href="style.css?v={stylesheet_version}"').replace('src="theme.js"',f'src="theme.js?v={theme_version}"').replace('href="assets/favicon.svg"',f'href="assets/favicon.svg?v={favicon_version}"').replace('href="assets/favicon.ico"',f'href="assets/favicon.ico?v={ico_version}"').replace('href="assets/apple-touch-icon.png"',f'href="assets/apple-touch-icon.png?v={apple_version}"'))
+    stamp_assets(APP)
     print(json.dumps({'papers':len(papers),'agentic':sum(p['agentic'] for p in papers),'agent_security':sum(p['agent_security'] for p in papers),'topics':topics,'themes':themes,'hierarchy':output['hierarchy_method']},indent=2),flush=True)
 
 

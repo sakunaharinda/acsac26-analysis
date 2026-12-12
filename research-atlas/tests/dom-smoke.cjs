@@ -112,6 +112,39 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
   click(selector);assert.equal(t.filtered().length,213,`Click affected filtering: ${selector}`);
  }
  assert.equal(w.document.documentElement.dataset.theme,rootTheme);
+ // Workbook taxonomy labels must drive the cloud, filters, and exports without
+ // changing the author-supplied keyword counting unit.
+ w.location.hash='agentic';await tick();t.clearFilters();
+ for(const label of ['Provenance','Governance']){
+  const node=w.document.querySelector(`#cloud [data-category="${label}"]`);
+  const expected=atlas.papers.filter(p=>p.agentic&&p.research_categories.includes(label)).length;
+  assert(node,`Category missing from cloud: ${label}`);
+  assert.match(node.getAttribute('aria-label'),new RegExp(`${expected} papers$`));
+ }
+ click('#cloud [data-category="Governance"]');
+ assert.equal(t.filtered().length,24);
+ assert(t.filtered().every(p=>p.agentic&&p.research_categories.includes('Governance')));
+ assert(w.document.querySelector('[data-clear="category"]'));
+ venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
+ assert.equal(t.filtered().length,atlas.papers.filter(p=>p.agentic&&p.venue==='Main conference'&&p.research_categories.includes('Governance')).length);
+ click('[data-cloudscope="agentic"][data-cloudmode="keywords"]');
+ assert(w.document.querySelector('#cloud [data-keyword]'),'Source keyword mode did not restore author terms');
+ click('#reset');assert.equal(t.state.category,'');assert.equal(t.filtered().length,52);
+ click('[data-cloudscope="agentic"][data-cloudmode="categories"]');
+ const provenance=w.document.querySelector('#cloud [data-category="Provenance"]');
+ provenance.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Enter',bubbles:true}));
+ assert.equal(t.filtered().length,10,'Keyboard category activation failed');
+ click('#export-filtered');
+ const categoryCSV=await new Promise((resolve,reject)=>{const reader=new w.FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsText(downloadedBlob)});
+ assert.match(categoryCSV,/"Research categories"/);
+ assert.match(categoryCSV,/Provenance/);
+ t.clearFilters();w.location.hash='security';await tick();
+ assert.match(w.document.querySelector('#cloud [data-category="Governance"]').getAttribute('aria-label'),/23 papers$/);
+ click('#cloud [data-category="Provenance"]');assert.equal(t.filtered().length,8);
+ assert(t.filtered().every(p=>p.agent_security));
+ t.clearFilters();w.location.hash='overview';await tick();
+ click('[data-cloudmode="categories"]');assert(w.document.querySelector('#cloud [data-category="Provenance"]'));
+ click('[data-cloudmode="keywords"]');assert(w.document.querySelector('#cloud [data-keyword]'));
  // Removed site controls must stay absent on every view.
  const assertRemovedControls=()=>{
   assert.equal(w.document.querySelector('#paper-dialog'),null);

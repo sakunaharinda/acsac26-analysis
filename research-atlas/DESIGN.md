@@ -16,6 +16,8 @@ Explicit collection, focus, search, concept, keyword, and cluster filters inters
 
 ## Visible content
 
+Agentic AI and Agent security use the research workbook's category taxonomy for coverage bars and a default Research categories cloud, with a separate Source keywords cloud mode. The overview also offers Agentic categories. Labels are clickable analysis filters, with plain text clear controls; they are not paper badges. Captions distinguish analytical coverage from author-supplied keywords and from claims of implemented mechanisms.
+
 Navigation includes Overview, Themes, Agentic AI, and Agent security. Research agenda and Papers routes are removed. Show aggregate analysis without individual paper lists, representative titles, map title tooltips, or tag badges. Applied filters remain as plain text clear controls. The standalone report follows the same aggregate-only scope.
 
 ## Verification

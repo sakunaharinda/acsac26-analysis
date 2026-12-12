@@ -1,0 +1,160 @@
+{
+  "source": {
+    "workbook": "agent_security_sok_report_refined.xlsx",
+    "repository": "agentic-governance-research",
+    "sheet": "Methodology & Threat Matrix",
+    "range": "D4:F48",
+    "sha256": "439e3661a63eb66ee0b7d9927f91fcd461fc82025e8331312293d39aef0e6b4a",
+    "source_rows": 44,
+    "values": {
+      "scope": [
+        "Both",
+        "Governance",
+        "Provenance"
+      ],
+      "profiling": [
+        "Behavioral Profile",
+        "Both",
+        "Provenance Lineage",
+        "Provenance graph",
+        "Static Policy"
+      ],
+      "output": [
+        "Access Control Policies",
+        "Anomaly Detection",
+        "Attak detection",
+        "Consensus / Resilient Voting",
+        "Execution Isolation",
+        "Observability / Auditing"
+      ]
+    }
+  },
+  "method": "Overlapping phrase-rule coverage in source-checked titles and abstracts of the LLM-agent cohort. Discussion, comparisons, and limitations may match; labels do not establish an implemented or effective mechanism. Unmatched work stays unclassified.",
+  "normalization": "Scope Both expands to Governance and Provenance. Profiling Both expands to Behavioral Profile and Provenance Lineage. Provenance graph is capitalized; Attak detection is corrected to Attack Detection. Original source values are retained.",
+  "categories": [
+    {
+      "id": "0",
+      "label": "Provenance",
+      "facet": "scope",
+      "source_values": [
+        "Provenance",
+        "Both"
+      ],
+      "definition": "Information origin, dependency, authenticity, and lineage; factual verification alone is not provenance.",
+      "pattern": "\\b(?:provenance|lineage|causal dependenc\\w*|causal chains?|information[- ]flow|data[- ]flow|taint\\w*|source authentic\\w*|origin authentic\\w*|trusted transport metadata|tracing chains of evidence)\\b"
+    },
+    {
+      "id": "1",
+      "label": "Governance",
+      "facet": "scope",
+      "source_values": [
+        "Governance",
+        "Both"
+      ],
+      "definition": "Authority, permissions, oversight, accountability, policy, and security enforcement.",
+      "pattern": "\\b(?:governance|authori[sz](?:ation|ed|e|ing)|access[- ]control|permissions?|least[- ]privilege|policy|policies|human (?:oversight|approval|review)|accountab\\w*|enforce\\w*|rules.of.engagement|admission (?:check\\w*|control)|user involvement|user[- ]involved|authenticat\\w*|delegated identit\\w*|capability claims|state[- ]admission)\\b"
+    },
+    {
+      "id": "2",
+      "label": "Behavioral Profile",
+      "facet": "profiling",
+      "source_values": [
+        "Behavioral Profile",
+        "Both"
+      ],
+      "definition": "Behavioral baselines, learned regularities, trace features, and fingerprinting.",
+      "pattern": "\\b(?:behavio(?:u)?ral (?:profil\\w*|baseline\\w*|anomal\\w*|fingerprint\\w*|constraint\\w*|pattern\\w*|model\\w*)|behavio(?:u)?r fingerprint\\w*|command sequences|tool[- ](?:call )?sequences|anomaly detect\\w*|anomalous behavio\\w*|learned (?:behavio\\w*|constraint\\w*|polic\\w*)|benign (?:histories|traces)|trace features|behavio(?:u)?r[- ]trained detectors?)\\b"
+    },
+    {
+      "id": "3",
+      "label": "Provenance Lineage",
+      "facet": "profiling",
+      "source_values": [
+        "Provenance Lineage",
+        "Both"
+      ],
+      "definition": "Origins and dependencies tracked across evidence, state, or execution.",
+      "pattern": "\\b(?:provenance|lineage|information[- ]flow|data[- ]flow|taint\\w*|causal dependenc\\w*|tracing chains of evidence|origin authentic\\w*|source authentic\\w*|trusted transport metadata)\\b"
+    },
+    {
+      "id": "4",
+      "label": "Static Policy",
+      "facet": "profiling",
+      "source_values": [
+        "Static Policy"
+      ],
+      "definition": "Explicit static, rule-based, deterministic or declarative constraints.",
+      "pattern": "\\b(?:static (?:access[- ]control|polic\\w*|rule\\w*)|rule[- ]based|deterministic (?:rules?|checks?|polic\\w*|action[- ]intent policy)|declarative|fixed (?:polic\\w*|verification rules?)|manifest[- ]bound|rules.of.engagement|tiered access[- ]control|statable property)\\b"
+    },
+    {
+      "id": "5",
+      "label": "Provenance Graph",
+      "facet": "profiling",
+      "source_values": [
+        "Provenance graph"
+      ],
+      "definition": "Graph representations explicitly tied to provenance or causal dependencies.",
+      "pattern": "\\b(?:provenance graphs?|causal graphs?|program dependenc\\w* graphs?|PDGs?)\\b"
+    },
+    {
+      "id": "6",
+      "label": "Access Control Policies",
+      "facet": "output",
+      "source_values": [
+        "Access Control Policies"
+      ],
+      "definition": "Policies and permission decisions governing agent actions and resource access.",
+      "pattern": "\\b(?:access[- ]control|authori[sz]ation|permissions?|least[- ]privilege|policy decision points?|action[- ]intent policy|rules.of.engagement|admission (?:check\\w*|control)|effect authorization)\\b"
+    },
+    {
+      "id": "7",
+      "label": "Observability / Auditing",
+      "facet": "output",
+      "source_values": [
+        "Observability / Auditing"
+      ],
+      "definition": "Execution logging, forensic records, traces, review, and auditability.",
+      "pattern": "\\b(?:observability|audit\\w*|forensic\\w*|logging|execution traces?|agent traces?|trace auditing|trace[- ]based|independent replay|re[- ]adjudicated|tamper[- ]evident|execution records?)\\b"
+    },
+    {
+      "id": "8",
+      "label": "Anomaly Detection",
+      "facet": "output",
+      "source_values": [
+        "Anomaly Detection"
+      ],
+      "definition": "Detection of departures from expected behavior or distributions.",
+      "pattern": "\\b(?:anomaly detect\\w*|anomalous behavio\\w*|behavio\\w* anomal\\w*|outlier detect\\w*)\\b"
+    },
+    {
+      "id": "9",
+      "label": "Execution Isolation",
+      "facet": "output",
+      "source_values": [
+        "Execution Isolation"
+      ],
+      "definition": "Sandboxing and architectural, input, privilege, or execution separation.",
+      "pattern": "\\b(?:execution isolation|sandbox\\w*|architectural isolation|architectural defense that separates|isolat\\w* (?:execution|code|interpreter|environment|process|agent|input)|separat\\w* per[- ]agent inputs|quarantin\\w*|privileged (?:planner|code))\\b"
+    },
+    {
+      "id": "10",
+      "label": "Consensus / Resilient Voting",
+      "facet": "output",
+      "source_values": [
+        "Consensus / Resilient Voting"
+      ],
+      "definition": "Consensus, voting, and committee-based resilience.",
+      "pattern": "\\b(?:consensus|vot(?:e|es|ing|er|ers)|committee|majority (?:decision|agreement))\\b"
+    },
+    {
+      "id": "11",
+      "label": "Attack Detection",
+      "facet": "output",
+      "source_values": [
+        "Attak detection"
+      ],
+      "definition": "Detection and identification of malicious activity, attacks, or manipulations.",
+      "pattern": "\\b(?:attack detect\\w*|threat detect\\w*|security detectors?|detect\\w* (?:malicious|attacks?|backdoors?|agent card manipulations|emerging threats)|identif\\w* (?:malicious|attacks?|agent card manipulations)|backdoor detect\\w*|detection of distributed backdoors|prefix detector|install[- ]time detection|credential tripwires)\\b"
+    }
+  ]
+}
