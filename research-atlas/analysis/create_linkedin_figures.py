@@ -25,10 +25,11 @@ from matplotlib.ticker import MultipleLocator
 
 OUT = APP/'social/linkedin'
 SIZE = (1800, 1200)
-BLUE = '#5395f5'
-INK = '#202427'
-BODY = '#656a6d'
-GRID = '#e9edf1'
+BG = '#faf9f6'
+ACCENT = '#9f1239'
+INK = '#292524'
+BODY = '#62574e'
+GRID = '#e7dfdb'
 
 
 def configure_font():
@@ -51,10 +52,11 @@ def configure_font():
 
 def bar_chart(title, subtitle, rows, denominator, step, notes, stem):
     """One unit per chart; percentage labels use its stated paper cohort."""
-    fig = plt.figure(figsize=(12, 8), dpi=150, facecolor='white')
+    fig = plt.figure(figsize=(12, 8), dpi=150, facecolor=BG)
     fig.text(.035, .950, title, fontsize=23, fontweight=600, color=INK, va='top')
     fig.text(.035, .897, subtitle, fontsize=12, color=BODY, va='top')
     ax = fig.add_axes([.342, .186, .608, .645])
+    ax.set_facecolor(BG)
     maximum = max(count for _, count in rows)
     ax.set_xlim(0, maximum*1.25)
     ax.set_ylim(-.55, len(rows)-.45)
@@ -71,7 +73,7 @@ def bar_chart(title, subtitle, rows, denominator, step, notes, stem):
     for i, (_, count) in enumerate(rows):
         ax.add_patch(FancyBboxPatch((0, i-.33), count, .66,
                                    boxstyle='round,pad=0,rounding_size=0.10',
-                                   facecolor=BLUE, edgecolor='none', zorder=3))
+                                   facecolor=ACCENT, edgecolor='none', zorder=3))
         ax.text(count+maximum*.022, i, f'{count}  ({100*count/denominator:.1f}%)',
                 fontsize=10.4, color=INK, va='center')
     ax.set_xlabel('Number of papers', fontsize=11, color=BODY, labelpad=13)
@@ -88,8 +90,8 @@ def bar_chart(title, subtitle, rows, denominator, step, notes, stem):
         box = artist.get_window_extent(renderer)
         if box.x0 < bounds.x0 or box.x1 > bounds.x1 or box.y0 < bounds.y0 or box.y1 > bounds.y1:
             raise ValueError(f'Clipped chart text: {artist.get_text()}')
-    fig.savefig(OUT/f'{stem}.png', dpi=150, facecolor='white')
-    fig.savefig(OUT/f'{stem}.svg', facecolor='white',
+    fig.savefig(OUT/f'{stem}.png', dpi=150, facecolor=BG)
+    fig.savefig(OUT/f'{stem}.svg', facecolor=BG,
                 metadata={'Creator': 'ACSAC Research Atlas / Matplotlib'})
     plt.close(fig)
 
@@ -196,7 +198,10 @@ def main():
     manifest = {'source': 'research-atlas/dist/data/atlas.json',
                 'source_sha256': hashlib.sha256(data_path.read_bytes()).hexdigest(),
                 'created_for': 'LinkedIn draft; not posted', 'size_pixels': list(SIZE),
-                'renderer': 'Matplotlib', 'font': font, 'figures': figures,
+                'renderer': 'Matplotlib', 'font': font,
+                'palette': {'source': 'Portfolio palette retained in dist/style.css',
+                            'background': BG, 'accent': ACCENT, 'ink': INK, 'body': BODY, 'grid': GRID},
+                'figures': figures,
                 'post_characters': len(draft)}
     (OUT/'figure-data.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
     from PIL import Image

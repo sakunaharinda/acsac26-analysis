@@ -8,6 +8,14 @@
   ],
   "renderer": "Matplotlib",
   "font": "Manrope",
+  "palette": {
+    "source": "Portfolio palette retained in dist/style.css",
+    "background": "#faf9f6",
+    "accent": "#9f1239",
+    "ink": "#292524",
+    "body": "#62574e",
+    "grid": "#e7dfdb"
+  },
   "figures": {
     "01-overall-topic-distribution": {
       "denominator": 213,

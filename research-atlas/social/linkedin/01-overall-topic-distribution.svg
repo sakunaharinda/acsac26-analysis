@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-12T12:45:56.878175</dc:date>
+    <dc:date>2026-12-12T12:46:53.568596</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -26,7 +26,7 @@ L 864 576
 L 864 0 
 L 0 0 
 z
-" style="fill: #ffffff"/>
+" style="fill: #faf9f6"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
@@ -35,19 +35,19 @@ L 820.8 468.864
 L 820.8 97.344 
 L 295.488 97.344 
 z
-" style="fill: #ffffff"/>
+" style="fill: #faf9f6"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <path d="M 295.488 468.864 
 L 295.488 97.344 
-" clip-path="url(#pa9c8ca83a9)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e9edf1; stroke-width: 0.8"/>
+" clip-path="url(#p7a012b0a77)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e7dfdb; stroke-width: 0.8"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
       <!-- 0 -->
-      <g style="fill: #656a6d" transform="translate(292.133 490.59) scale(0.11 -0.11)">
+      <g style="fill: #62574e" transform="translate(292.133 490.59) scale(0.11 -0.11)">
        <defs>
         <path id="Manrope-Regular-21d" d="M 1952 -96 
 Q 1526 -96 1185 102 
@@ -91,12 +91,12 @@ z
      <g id="line2d_3">
       <path d="M 393.220465 468.864 
 L 393.220465 97.344 
-" clip-path="url(#pa9c8ca83a9)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e9edf1; stroke-width: 0.8"/>
+" clip-path="url(#p7a012b0a77)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e7dfdb; stroke-width: 0.8"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
       <!-- 10 -->
-      <g style="fill: #656a6d" transform="translate(387.720465 490.59) scale(0.11 -0.11)">
+      <g style="fill: #62574e" transform="translate(387.720465 490.59) scale(0.11 -0.11)">
        <defs>
         <path id="Manrope-Regular-21e" d="M 1251 0 
 L 1251 4083 
@@ -118,12 +118,12 @@ z
      <g id="line2d_5">
       <path d="M 490.95293 468.864 
 L 490.95293 97.344 
-" clip-path="url(#pa9c8ca83a9)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e9edf1; stroke-width: 0.8"/>
+" clip-path="url(#p7a012b0a77)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e7dfdb; stroke-width: 0.8"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
       <!-- 20 -->
-      <g style="fill: #656a6d" transform="translate(484.46293 490.59) scale(0.11 -0.11)">
+      <g style="fill: #62574e" transform="translate(484.46293 490.59) scale(0.11 -0.11)">
        <defs>
         <path id="Manrope-Regular-21f" d="M 320 3 
 L 323 432 
@@ -163,12 +163,12 @@ z
      <g id="line2d_7">
       <path d="M 588.685395 468.864 
 L 588.685395 97.344 
-" clip-path="url(#pa9c8ca83a9)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e9edf1; stroke-width: 0.8"/>
+" clip-path="url(#p7a012b0a77)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e7dfdb; stroke-width: 0.8"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
       <!-- 30 -->
-      <g style="fill: #656a6d" transform="translate(582.289067 490.59) scale(0.11 -0.11)">
+      <g style="fill: #62574e" transform="translate(582.289067 490.59) scale(0.11 -0.11)">
        <defs>
         <path id="Manrope-Regular-220" d="M 1686 -93 
 Q 1344 -93 1056 28 
@@ -211,12 +211,12 @@ z
      <g id="line2d_9">
       <path d="M 686.41786 468.864 
 L 686.41786 97.344 
-" clip-path="url(#pa9c8ca83a9)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e9edf1; stroke-width: 0.8"/>
+" clip-path="url(#p7a012b0a77)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e7dfdb; stroke-width: 0.8"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
       <!-- 40 -->
-      <g style="fill: #656a6d" transform="translate(679.820439 490.59) scale(0.11 -0.11)">
+      <g style="fill: #62574e" transform="translate(679.820439 490.59) scale(0.11 -0.11)">
        <defs>
         <path id="Manrope-Regular-221" d="M 2477 0 
 L 2477 893 
@@ -246,12 +246,12 @@ z
      <g id="line2d_11">
       <path d="M 784.150326 468.864 
 L 784.150326 97.344 
-" clip-path="url(#pa9c8ca83a9)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e9edf1; stroke-width: 0.8"/>
+" clip-path="url(#p7a012b0a77)" style="fill: none; stroke-dasharray: 3.2,3.2; stroke-dashoffset: 0; stroke: #e7dfdb; stroke-width: 0.8"/>
      </g>
      <g id="line2d_12"/>
      <g id="text_6">
       <!-- 50 -->
-      <g style="fill: #656a6d" transform="translate(777.619076 490.59) scale(0.11 -0.11)">
+      <g style="fill: #62574e" transform="translate(777.619076 490.59) scale(0.11 -0.11)">
        <defs>
         <path id="Manrope-Regular-222" d="M 1808 -96 
 Q 1450 -96 1146 51 
@@ -295,7 +295,7 @@ z
     </g>
     <g id="text_7">
      <!-- Number of papers -->
-     <g style="fill: #656a6d" transform="translate(513.048297 518.616) scale(0.11 -0.11)">
+     <g style="fill: #62574e" transform="translate(513.048297 518.616) scale(0.11 -0.11)">
       <defs>
        <path id="Manrope-Regular-52" d="M 448 0 
 L 448 4608 
@@ -664,7 +664,7 @@ z
      <g id="line2d_13"/>
      <g id="text_8">
       <!-- Agentic AI security &amp; governance -->
-      <g style="fill: #656a6d" transform="translate(98.043062 124.077887) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(98.043062 124.077887) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-1" d="M 128 0 
 L 1715 4608 
@@ -955,7 +955,7 @@ z
      <g id="line2d_14"/>
      <g id="text_9">
       <!-- Detection, defense &amp; threat -->
-      <g style="fill: #656a6d" transform="translate(126.67875 152.529446) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(126.67875 152.529446) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-1f" d="M 448 0 
 L 448 4608 
@@ -1099,7 +1099,7 @@ z
        <use xlink:href="#Manrope-Regular-126" transform="translate(1237.078125 0)"/>
       </g>
       <!-- intelligence -->
-      <g style="fill: #656a6d" transform="translate(216.998781 169.194646) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(216.998781 169.194646) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-f5" d="M 512 0 
 L 512 4704 
@@ -1128,7 +1128,7 @@ z
      <g id="line2d_15"/>
      <g id="text_10">
       <!-- Hardware trust, cryptography &amp; -->
-      <g style="fill: #656a6d" transform="translate(106.699344 189.313604) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(106.699344 189.313604) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-3a" d="M 448 0 
 L 448 4608 
@@ -1194,7 +1194,7 @@ z
        <use xlink:href="#Manrope-Regular-2c4" transform="translate(1375.734375 0)"/>
       </g>
       <!-- secure execution -->
-      <g style="fill: #656a6d" transform="translate(184.703094 205.978804) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(184.703094 205.978804) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-144" d="M 64 0 
 L 1414 1747 
@@ -1235,7 +1235,7 @@ z
      <g id="line2d_16"/>
      <g id="text_11">
       <!-- Software vulnerabilities, malware -->
-      <g style="fill: #656a6d" transform="translate(97.49025 226.097762) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(97.49025 226.097762) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-76" d="M 2048 -96 
 Q 1565 -96 1179 65 
@@ -1319,7 +1319,7 @@ z
        <use xlink:href="#Manrope-Regular-ca" transform="translate(1457.921875 0)"/>
       </g>
       <!-- &amp; repair -->
-      <g style="fill: #656a6d" transform="translate(239.629781 242.762962) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(239.629781 242.762962) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-2c4"/>
        <use xlink:href="#Manrope-Regular-287" transform="translate(65.15625 0)"/>
        <use xlink:href="#Manrope-Regular-11b" transform="translate(85.15625 0)"/>
@@ -1335,7 +1335,7 @@ z
      <g id="line2d_17"/>
      <g id="text_12">
       <!-- ML robustness, privacy &amp; -->
-      <g style="fill: #656a6d" transform="translate(143.688219 262.881921) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(143.688219 262.881921) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-51" d="M 448 0 
 L 448 4608 
@@ -1389,7 +1389,7 @@ z
        <use xlink:href="#Manrope-Regular-2c4" transform="translate(1072.546875 0)"/>
       </g>
       <!-- generative models -->
-      <g style="fill: #656a6d" transform="translate(178.658375 279.547121) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(178.658375 279.547121) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-dd"/>
        <use xlink:href="#Manrope-Regular-ca" transform="translate(59.203125 0)"/>
        <use xlink:href="#Manrope-Regular-fb" transform="translate(116.15625 0)"/>
@@ -1414,7 +1414,7 @@ z
      <g id="line2d_18"/>
      <g id="text_13">
       <!-- Connected devices, healthcare &amp; -->
-      <g style="fill: #656a6d" transform="translate(96.521875 299.666079) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(96.521875 299.666079) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-19" d="M 2314 -96 
 Q 1626 -96 1152 209 
@@ -1475,7 +1475,7 @@ z
        <use xlink:href="#Manrope-Regular-2c4" transform="translate(1459.15625 0)"/>
       </g>
       <!-- physical systems -->
-      <g style="fill: #656a6d" transform="translate(186.212844 316.331279) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(186.212844 316.331279) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-118"/>
        <use xlink:href="#Manrope-Regular-e2" transform="translate(59.203125 0)"/>
        <use xlink:href="#Manrope-Regular-145" transform="translate(118.609375 0)"/>
@@ -1499,7 +1499,7 @@ z
      <g id="line2d_19"/>
      <g id="text_14">
       <!-- Evidence integrity, evaluation &amp; -->
-      <g style="fill: #656a6d" transform="translate(107.833562 336.450238) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(107.833562 336.450238) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-23" d="M 448 0 
 L 448 4608 
@@ -1551,7 +1551,7 @@ z
        <use xlink:href="#Manrope-Regular-2c4" transform="translate(1366.4375 0)"/>
       </g>
       <!-- recovery -->
-      <g style="fill: #656a6d" transform="translate(233.701344 353.115438) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(233.701344 353.115438) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-11b"/>
        <use xlink:href="#Manrope-Regular-ca" transform="translate(35.046875 0)"/>
        <use xlink:href="#Manrope-Regular-c0" transform="translate(93.5 0)"/>
@@ -1567,7 +1567,7 @@ z
      <g id="line2d_20"/>
      <g id="text_15">
       <!-- Wireless, location &amp; protocol -->
-      <g style="fill: #656a6d" transform="translate(122.809063 373.234396) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(122.809063 373.234396) scale(0.122 -0.122)">
        <defs>
         <path id="Manrope-Regular-96" d="M 1437 0 
 L 106 4608 
@@ -1617,7 +1617,7 @@ z
        <use xlink:href="#Manrope-Regular-f5" transform="translate(1285.5 0)"/>
       </g>
       <!-- security -->
-      <g style="fill: #656a6d" transform="translate(236.568344 389.899596) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(236.568344 389.899596) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-11f"/>
        <use xlink:href="#Manrope-Regular-ca" transform="translate(52.5 0)"/>
        <use xlink:href="#Manrope-Regular-c0" transform="translate(110.953125 0)"/>
@@ -1633,7 +1633,7 @@ z
      <g id="line2d_21"/>
      <g id="text_16">
       <!-- Human factors, phishing &amp; research -->
-      <g style="fill: #656a6d" transform="translate(83.321094 410.018554) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(83.321094 410.018554) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-3a"/>
        <use xlink:href="#Manrope-Regular-12b" transform="translate(68.453125 0)"/>
        <use xlink:href="#Manrope-Regular-fa" transform="translate(127.859375 0)"/>
@@ -1670,7 +1670,7 @@ z
        <use xlink:href="#Manrope-Regular-e2" transform="translate(1573.109375 0)"/>
       </g>
       <!-- ethics -->
-      <g style="fill: #656a6d" transform="translate(247.218562 426.683754) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(247.218562 426.683754) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-ca"/>
        <use xlink:href="#Manrope-Regular-126" transform="translate(58.453125 0)"/>
        <use xlink:href="#Manrope-Regular-e2" transform="translate(98.5 0)"/>
@@ -1684,7 +1684,7 @@ z
      <g id="line2d_22"/>
      <g id="text_17">
       <!-- Web privacy &amp; browser security -->
-      <g style="fill: #656a6d" transform="translate(108.279625 455.135313) scale(0.122 -0.122)">
+      <g style="fill: #62574e" transform="translate(108.279625 455.135313) scale(0.122 -0.122)">
        <use xlink:href="#Manrope-Regular-96"/>
        <use xlink:href="#Manrope-Regular-ca" transform="translate(87.546875 0)"/>
        <use xlink:href="#Manrope-Regular-bf" transform="translate(146 0)"/>
@@ -1730,11 +1730,11 @@ Q 295.488 129.714059 295.488 126.035644
 L 295.488 109.114931 
 Q 295.488 105.436515 296.465325 105.436515 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_18">
     <!-- 43  (20.2%) -->
-    <g style="fill: #202427" transform="translate(724.983091 121.558487) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(724.983091 121.558487) scale(0.104 -0.104)">
      <defs>
       <path id="Manrope-Regular-262" d="M 2102 -957 
 Q 1725 -525 1454 8 
@@ -1865,11 +1865,11 @@ Q 295.488 166.498218 295.488 162.819802
 L 295.488 145.899089 
 Q 295.488 142.220673 296.465325 142.220673 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_19">
     <!-- 31  (14.6%) -->
-    <g style="fill: #202427" transform="translate(607.704133 158.342646) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(607.704133 158.342646) scale(0.104 -0.104)">
      <defs>
       <path id="Manrope-Regular-223" d="M 2006 -96 
 Q 1574 -96 1220 113 
@@ -1938,11 +1938,11 @@ Q 295.488 203.282376 295.488 199.60396
 L 295.488 182.683248 
 Q 295.488 179.004832 296.465325 179.004832 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_20">
     <!-- 28  (13.1%) -->
-    <g style="fill: #202427" transform="translate(578.384394 195.126804) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(578.384394 195.126804) scale(0.104 -0.104)">
      <defs>
       <path id="Manrope-Regular-225" d="M 1853 -96 
 Q 1421 -96 1089 77 
@@ -2014,11 +2014,11 @@ Q 295.488 240.066535 295.488 236.388119
 L 295.488 219.467406 
 Q 295.488 215.78899 296.465325 215.78899 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_21">
     <!-- 23  (10.8%) -->
-    <g style="fill: #202427" transform="translate(529.518161 231.910962) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(529.518161 231.910962) scale(0.104 -0.104)">
      <use xlink:href="#Manrope-Regular-21f"/>
      <use xlink:href="#Manrope-Regular-220" transform="translate(57 0)"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(112.296875 0)"/>
@@ -2043,11 +2043,11 @@ Q 295.488 276.850693 295.488 273.172277
 L 295.488 256.251564 
 Q 295.488 252.573149 296.465325 252.573149 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_22">
     <!-- 22  (10.3%) -->
-    <g style="fill: #202427" transform="translate(519.744914 268.695121) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(519.744914 268.695121) scale(0.104 -0.104)">
      <use xlink:href="#Manrope-Regular-21f"/>
      <use xlink:href="#Manrope-Regular-21f" transform="translate(57 0)"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(114 0)"/>
@@ -2072,11 +2072,11 @@ Q 295.488 313.634851 295.488 309.956436
 L 295.488 293.035723 
 Q 295.488 289.357307 296.465325 289.357307 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_23">
     <!-- 21  (9.9%) -->
-    <g style="fill: #202427" transform="translate(509.971668 305.479279) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(509.971668 305.479279) scale(0.104 -0.104)">
      <defs>
       <path id="Manrope-Regular-226" d="M 1965 4701 
 Q 2400 4701 2753 4491 
@@ -2144,11 +2144,11 @@ Q 295.488 350.41901 295.488 346.740594
 L 295.488 329.819881 
 Q 295.488 326.141465 296.465325 326.141465 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_24">
     <!-- 16  (7.5%) -->
-    <g style="fill: #202427" transform="translate(461.105435 342.263438) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(461.105435 342.263438) scale(0.104 -0.104)">
      <defs>
       <path id="Manrope-Regular-224" d="M 694 0 
 L 2390 4150 
@@ -2184,11 +2184,11 @@ Q 295.488 387.203168 295.488 383.524752
 L 295.488 366.60404 
 Q 295.488 362.925624 296.465325 362.925624 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_25">
     <!-- 13  (6.1%) -->
-    <g style="fill: #202427" transform="translate(431.785696 379.047596) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(431.785696 379.047596) scale(0.104 -0.104)">
      <use xlink:href="#Manrope-Regular-21e"/>
      <use xlink:href="#Manrope-Regular-220" transform="translate(39 0)"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(94.296875 0)"/>
@@ -2212,11 +2212,11 @@ Q 295.488 423.987327 295.488 420.308911
 L 295.488 403.388198 
 Q 295.488 399.709782 296.465325 399.709782 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_26">
     <!-- 8  (3.8%) -->
-    <g style="fill: #202427" transform="translate(382.919463 415.831754) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(382.919463 415.831754) scale(0.104 -0.104)">
      <use xlink:href="#Manrope-Regular-225"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(58.046875 0)"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(78.046875 0)"/>
@@ -2239,11 +2239,11 @@ Q 295.488 460.771485 295.488 457.093069
 L 295.488 440.172356 
 Q 295.488 436.493941 296.465325 436.493941 
 z
-" clip-path="url(#pa9c8ca83a9)" style="fill: #5395f5"/>
+" clip-path="url(#p7a012b0a77)" style="fill: #9f1239"/>
    </g>
    <g id="text_27">
     <!-- 8  (3.8%) -->
-    <g style="fill: #202427" transform="translate(382.919463 452.615913) scale(0.104 -0.104)">
+    <g style="fill: #292524" transform="translate(382.919463 452.615913) scale(0.104 -0.104)">
      <use xlink:href="#Manrope-Regular-225"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(58.046875 0)"/>
      <use xlink:href="#Manrope-Regular-287" transform="translate(78.046875 0)"/>
@@ -2258,7 +2258,7 @@ z
   </g>
   <g id="text_28">
    <!-- Research topic distribution -->
-   <g style="fill: #202427" transform="translate(30.24 53.318) scale(0.23 -0.23)">
+   <g style="fill: #292524" transform="translate(30.24 53.318) scale(0.23 -0.23)">
     <defs>
      <path id="Manrope-SemiBold-72" d="M 448 0 
 L 448 4608 
@@ -2752,7 +2752,7 @@ z
   </g>
   <g id="text_29">
    <!-- 213 ACSAC 2026 papers · 98 main-conference + 115 workshop papers -->
-   <g style="fill: #656a6d" transform="translate(30.24 72.12) scale(0.12 -0.12)">
+   <g style="fill: #62574e" transform="translate(30.24 72.12) scale(0.12 -0.12)">
     <defs>
      <path id="Manrope-Regular-252" d="M 733 1674 
 Q 589 1674 486 1771 
@@ -2870,7 +2870,7 @@ z
   </g>
   <g id="text_30">
    <!-- One exploratory semantic theme per paper; the ten groups sum to 213. Labels are analyst interpretations. -->
-   <g style="fill: #656a6d" transform="translate(30.24 534.6498) scale(0.093 -0.093)">
+   <g style="fill: #62574e" transform="translate(30.24 534.6498) scale(0.093 -0.093)">
     <defs>
      <path id="Manrope-Regular-58" d="M 2314 -96 
 Q 1626 -96 1152 209 
@@ -3029,7 +3029,7 @@ z
   </g>
   <g id="text_31">
    <!-- This is a thematic distribution, not a measure of research impact or change over time. -->
-   <g style="fill: #656a6d" transform="translate(30.24 548.4738) scale(0.093 -0.093)">
+   <g style="fill: #62574e" transform="translate(30.24 548.4738) scale(0.093 -0.093)">
     <defs>
      <path id="Manrope-Regular-7d" d="M 1674 0 
 L 1674 4157 
@@ -3133,7 +3133,7 @@ z
   </g>
   <g id="text_32">
    <!-- sakunah.com/acsac26 -->
-   <g style="fill: #202427" transform="translate(30.24 558.174) scale(0.095 -0.095)">
+   <g style="fill: #292524" transform="translate(30.24 558.174) scale(0.095 -0.095)">
     <defs>
      <path id="Manrope-Regular-256" d="M 1613 4608 
 L 2096 4608 
@@ -3166,7 +3166,7 @@ z
   </g>
   <g id="text_33">
    <!-- ACSAC 2026 · Independent proceedings analysis -->
-   <g style="fill: #656a6d" transform="translate(626.144766 558.234) scale(0.093 -0.093)">
+   <g style="fill: #62574e" transform="translate(626.144766 558.234) scale(0.093 -0.093)">
     <use xlink:href="#Manrope-Regular-1"/>
     <use xlink:href="#Manrope-Regular-19" transform="translate(61.34375 0)"/>
     <use xlink:href="#Manrope-Regular-76" transform="translate(135.890625 0)"/>
@@ -3216,7 +3216,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pa9c8ca83a9">
+  <clipPath id="p7a012b0a77">
    <rect x="295.488" y="97.344" width="525.312" height="371.52"/>
   </clipPath>
  </defs>
