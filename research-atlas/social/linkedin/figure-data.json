@@ -1,0 +1,83 @@
+{
+  "source": "research-atlas/dist/data/atlas.json",
+  "source_sha256": "c6993dce43b00b2dcda6449b2bd8260a8d60dea2eab6b6b836fd5ddb58b36b9a",
+  "created_for": "LinkedIn draft; not posted",
+  "size_pixels": [
+    1800,
+    1200
+  ],
+  "renderer": "Matplotlib",
+  "font": "Manrope",
+  "figures": {
+    "01-overall-topic-distribution": {
+      "denominator": 213,
+      "unit": "Papers assigned to each exclusive semantic theme",
+      "exclusive": true,
+      "values": {
+        "Agentic AI security & governance": 43,
+        "Detection, defense & threat intelligence": 31,
+        "Hardware trust, cryptography & secure execution": 28,
+        "Software vulnerabilities, malware & repair": 23,
+        "ML robustness, privacy & generative models": 22,
+        "Connected devices, healthcare & physical systems": 21,
+        "Evidence integrity, evaluation & recovery": 16,
+        "Wireless, location & protocol security": 13,
+        "Human factors, phishing & research ethics": 8,
+        "Web privacy & browser security": 8
+      }
+    },
+    "02-agentic-ai-topics": {
+      "denominator": 52,
+      "security_of_agents": 40,
+      "unit": "Distinct papers per overlapping workbook-derived category",
+      "exclusive": false,
+      "values": {
+        "Governance": 24,
+        "Provenance / lineage": 10,
+        "Static policy": 10,
+        "Access-control policies": 10,
+        "Attack detection": 9,
+        "Observability / auditing": 7,
+        "Behavioral profiling": 3,
+        "Execution isolation": 3,
+        "Consensus / resilient voting": 2,
+        "Anomaly detection": 1
+      },
+      "mappings": {
+        "Governance": [
+          "Governance"
+        ],
+        "Provenance / lineage": [
+          "Provenance",
+          "Provenance Graph",
+          "Provenance Lineage"
+        ],
+        "Static policy": [
+          "Static Policy"
+        ],
+        "Access-control policies": [
+          "Access Control Policies"
+        ],
+        "Attack detection": [
+          "Attack Detection"
+        ],
+        "Observability / auditing": [
+          "Observability / Auditing"
+        ],
+        "Behavioral profiling": [
+          "Behavioral Profile"
+        ],
+        "Execution isolation": [
+          "Execution Isolation"
+        ],
+        "Consensus / resilient voting": [
+          "Consensus / Resilient Voting"
+        ],
+        "Anomaly detection": [
+          "Anomaly Detection"
+        ]
+      }
+    }
+  },
+  "post_characters": 1890
+}

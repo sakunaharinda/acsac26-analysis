@@ -1,0 +1,22 @@
+I analysed 213 papers from ACSAC 2026’s main conference and workshops to map the research landscape and take a closer look at agentic AI security.
+
+The largest exploratory theme was agentic AI security and governance (43 papers), followed by detection, defence and threat intelligence (31), and hardware trust, cryptography and secure execution (28).
+
+Using a separate scope review, I identified 52 papers addressing LLM-agent systems. 40 of those addressed the security of agents themselves.
+
+Within that 52-paper cohort, overlapping topic labels highlighted governance (24 papers), provenance or lineage (10), access-control policies (10), and attack detection (9).
+
+The first figure assigns each paper to one broad semantic theme. The second uses overlapping topic labels from titles and abstracts. These counts describe research coverage, not deployed capabilities or effectiveness.
+
+Explore the analysis: https://sakunah.com/acsac26/
+
+The findings sharpen the future research questions I want to test:
+
+• How can we verify evidence across agent boundaries while distinguishing its origin from its factual correctness?
+• How can approved intent remain bound to the side effect actually executed, including across delegation and changing tool state?
+• How can policies adapt without learning poisoned behaviour or expanding an agent’s authority unsafely?
+• How can we recover trustworthy persistent state and evaluate security with independent evidence while preserving useful work?
+
+For cybersecurity, AI and governance professionals across Aotearoa New Zealand: which of these areas deserves more attention in practice? I’d welcome connections with researchers, engineers and practitioners working on these problems. Let’s connect, compare experiences and discuss your thoughts on the most useful next steps.
+
+#ACSAC2026 #AgenticAI #AISecurity #AIGovernance #Cybersecurity #NewZealand
