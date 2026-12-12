@@ -10,7 +10,7 @@ From the proceedings directory:
 python3 research-atlas/serve.py
 ```
 
-Visit http://127.0.0.1:8891. No analysis dependencies are needed to explore the precomputed app. The local server also opens allow-listed source PDFs. Hosted copies use publisher DOI links instead of distributing the PDF collection.
+Visit http://127.0.0.1:8891. No analysis dependencies are needed to explore the precomputed app. The website shows aggregate analysis without paper listings or tag badges. The source CSV and analysis artifacts remain available for download.
 
 The standalone analysis is `dist/report.html`, also linked from the app. Read `analysis/pipeline.py` for the analysis code; `analysis/audit.py` owns CSV reconciliation, `analysis/research.json` contains cited research synthesis, and `analysis/embed.py` owns cached embeddings. There is no `analysis.py`.
 
@@ -65,4 +65,4 @@ Seven source-integrity tests and simulated DOM integration checks pass. The loop
 
 ## Interface regression checks
 
-Install the development dependency with `npm install` inside `research-atlas`, then run `npm test` and `npm run test:hosted`. The simulated DOM suite covers actual click propagation (including the root color-theme collision), collection/focus intersections, view-scope boundaries, matching paper-list handoff, resets, numeric topic IDs, search normalization, menu state, removed-control checks, and pagination. It does not replace a browser visual review. See [UNSLOP.md](UNSLOP.md) for the approved refinement and its verification limits.
+Install the development dependency with `npm install` inside `research-atlas`, then run `npm test` and `npm run test:hosted`. The simulated DOM suite covers actual click propagation (including the root color-theme collision), collection/focus intersections, view-scope boundaries, resets, numeric topic IDs, search normalization, menu state, and absence of removed paper lists, agenda views, tags, and source links. It does not replace a browser visual review. See [UNSLOP.md](UNSLOP.md) for the approved refinement and its verification limits.

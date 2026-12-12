@@ -12,7 +12,11 @@ The Research Atlas mark is a folded paper branching into two theme nodes. It con
 
 ## Selection contract
 
-Explicit collection, focus, search, concept, keyword, and cluster filters intersect. View-level agentic/security cohorts remain separate from explicit focus. The result summary, charts, selected theme representatives, paper list, and export share the same selection. Theme actions use data-theme-id, distinct from the root color-mode data-theme attribute. A reset cancels pending search, clears the selection, and returns pagination to the first page.
+Explicit collection, focus, search, concept, keyword, and cluster filters intersect. View-level agentic/security cohorts remain separate from explicit focus. The result summary, charts, and export share the same selection. Theme actions use data-theme-id, distinct from the root color-mode data-theme attribute. A reset cancels pending search, clears the selection.
+
+## Visible content
+
+Navigation includes Overview, Themes, Agentic AI, and Agent security. Research agenda and Papers routes are removed. Show aggregate analysis without individual paper lists, representative titles, map title tooltips, or tag badges. Applied filters remain as plain text clear controls. The standalone report follows the same aggregate-only scope.
 
 ## Verification
 

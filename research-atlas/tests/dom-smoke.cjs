@@ -34,6 +34,7 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  const source=fs.readFileSync(path.join(app,'dist/app.js'),'utf8');
  await w.eval('(async()=>{'+source+'\nwindow.__atlasTest={state,filtered,render,navigate,clearFilters};})()');
  const t=w.__atlasTest;
+ const atlas=JSON.parse(fs.readFileSync(path.join(app,'dist/data/atlas.json'),'utf8'));
  assert.equal(t.filtered().length,213);
  // Invalid cluster state must recover, rather than show a "Theme NaN" chip
  // and silently exclude every paper.
@@ -84,21 +85,11 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  w.location.hash='security';await tick();assert.equal(t.filtered().length,40);
  click('#venue');venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
  assert.equal(t.filtered().length,12);
- click('[data-open-selection]');await tick();
- assert.equal(w.location.hash,'#papers');
- assert.equal(t.filtered().length,12,'Paper list lost the selected view cohort');
- click('#nav a[href="#papers"]');await tick();
- assert.equal(t.filtered().length,98,'Paper navigation did not clear the implicit cohort');
- assert.match(w.document.querySelector('#result-count').textContent,/98 of 213/,'Same-page navigation left stale counts');
- click('#reset');assert.equal(t.filtered().length,213,'Reset did not clear the carried cohort');
+ t.clearFilters();
  w.location.hash='themes';await tick();t.clearFilters();
  assert.equal(w.document.querySelectorAll('#map circle').length,213);
  venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
  assert.equal(w.document.querySelectorAll('#map circle').length,98);
- const selectedIds=new Set(t.filtered().map(p=>p.id));
- for(const node of w.document.querySelectorAll('.theme-list [data-paper-id]')){
-  assert(selectedIds.has(node.dataset.paperId),'Theme representative escaped the collection filter');
- }
  click('#reset');
  click('[data-theme-id="0"]');assert.equal(t.filtered().length,22);assert(w.document.querySelector('[data-clear="theme"]'));
  click('[data-clear="theme"]');assert.equal(t.filtered().length,213);
@@ -125,41 +116,50 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  const assertRemovedControls=()=>{
   assert.equal(w.document.querySelector('#paper-dialog'),null);
   assert.equal(w.document.querySelector('a[href="#quality"]'),null);
-  assert.equal(w.document.querySelector('[data-paper], [data-copydoi], [data-auditfilter]'),null);
+  assert.equal(w.document.querySelector('[data-paper], [data-paper-id], [data-copydoi], [data-auditfilter]'),null);
+  assert.equal(w.document.querySelector('.paper-list, .paper-row, .paper-title, .paper-tags, .tag, .chip, .term-list, .opportunity'),null);
+  assert.equal(w.document.querySelector('a[href="#papers"], a[href="#directions"]'),null);
+  assert(!/research agenda|representative papers|view all papers/i.test(w.document.querySelector('#app').textContent));
+  const text=w.document.querySelector('#view').textContent;
+  for(const paper of atlas.papers) assert(!text.includes(paper.title),`Paper title remains visible: ${paper.title}`);
+  for(const source of atlas.research.sources) assert(!text.includes(source.title),`Source paper remains visible: ${source.title}`);
   assert(!/read details|data audit|data quality/i.test(w.document.querySelector('#app').textContent));
   for(const link of w.document.querySelectorAll('#app a[href]')){
    assert(!/^https?:/i.test(link.getAttribute('href')),'An outbound source link remains');
    assert(!link.getAttribute('href').includes('audit.json'),'An audit download remains');
   }
  };
- for(const route of ['overview','themes','agentic','security','directions','papers','method']){
+ for(const route of ['overview','themes','agentic','security','method']){
   w.location.hash=route;await tick();assertRemovedControls();
  }
  assert.match(w.document.querySelector('#view').textContent,/BERTopic configurations/);
- w.location.hash='directions';await tick();assert.equal(w.document.querySelectorAll('.opportunity').length,6);
  assert(w.document.querySelector('#filter-section').hidden);
- w.location.hash='quality';await tick();
- assert.match(w.document.querySelector('#page-title').textContent,/ACSAC 2026 research landscape/,'Removed audit route did not fall back to overview');
- assertRemovedControls();
+ for(const route of ['quality','directions','papers']){
+  w.location.hash=route;await tick();
+  assert.match(w.document.querySelector('#page-title').textContent,/ACSAC 2026 research landscape/,'Removed route did not fall back to overview');
+  assertRemovedControls();
+ }
  for(const node of w.document.querySelectorAll('link[href],script[src]')){const value=node.getAttribute('href')||node.getAttribute('src');assert(new URL(value,w.location.href).pathname.startsWith(basePath),'Asset escaped deployment base path');}
  const report=new JSDOM(fs.readFileSync(path.join(app,'dist/report.html'),'utf8'));
  assert.equal(report.window.document.querySelectorAll('a[href^="http"], a[href*="audit.json"]').length,0,'Report retained source/audit links');
- assert(!/What was verified/.test(report.window.document.body.textContent));
+ const reportText=report.window.document.body.textContent;
+ assert(!/What was verified|research agenda|Connection to your current research|External comparators/i.test(reportText));
+ for(const paper of atlas.papers) assert(!reportText.includes(paper.title),`Report retained paper: ${paper.title}`);
+ for(const source of atlas.research.sources) assert(!reportText.includes(source.title),`Report retained source paper: ${source.title}`);
  report.window.close();
- w.location.hash='papers';await tick();t.clearFilters();
+ w.location.hash='overview';await tick();t.clearFilters();
  const search=w.document.querySelector('#search');search.value='zzzz_no_such_paper';search.dispatchEvent(new w.Event('input'));await new Promise(r=>setTimeout(r,210));assert.equal(t.filtered().length,0);assert(w.document.querySelector('.empty'));
- t.clearFilters();click('[data-next]');assert.match(w.document.querySelector('.pagination').textContent,/16–30 of 213/);
+ t.clearFilters();
  search.value='  simic  ';search.dispatchEvent(new w.Event('input'));await new Promise(r=>setTimeout(r,210));
  assert.equal(t.filtered().length,1,'Search did not normalize diacritics and whitespace');
  assert.match(t.filtered()[0].title,/Automated CTI Labeling/);
  click('#reset');assert.equal(t.filtered().length,213);
- assert.match(w.document.querySelector('.pagination').textContent,/1–15 of 213/,'Reset retained old pagination');
  // Reset must cancel a pending search update rather than restoring stale text.
  search.value='no_such_paper';search.dispatchEvent(new w.Event('input'));click('#reset');
  await new Promise(r=>setTimeout(r,210));assert.equal(t.filtered().length,213);
  click('#theme-toggle');assert.equal(w.document.documentElement.dataset.theme,'dark');
  console.log('URL:',testURL);
- console.log('DOM checks passed: ordinary clicks, color/semantic theme separation, filter intersections, view scope, selection handoff, exported rows, theme representatives, normalized search, reset, menu state, numeric topic IDs, pagination, and absence of removed audit/detail/source controls.');
+ console.log('DOM checks passed: ordinary clicks, color/semantic theme separation, filter intersections, view scope, exported rows, normalized search, reset, menu state, numeric topic IDs, and absence of removed agenda, paper listings, tags, audit/detail/source controls.');
  console.log('Scope: simulated DOM only; layout, canvas typography, and real-browser accessibility were not verified.');
  w.close();
 })().catch(error=>{console.error(error);process.exitCode=1;w.close()});
