@@ -1,0 +1,7 @@
+bertopic==0.17.4
+hdbscan==0.8.44
+numpy==2.5.5
+scikit-learn==1.10.0
+sentence-transformers==6.3.0
+umap-learn==0.6.0
+wordcloud==1.9.6

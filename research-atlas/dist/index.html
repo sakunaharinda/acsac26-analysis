@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Explore verified ACSAC 2026 papers, topic clusters, and agentic AI security research directions.">
+  <title>ACSAC Research Atlas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>try{const t=localStorage.getItem('atlas-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to analysis</a>
+  <header class="glass header">
+    <a href="#overview" class="brand" aria-label="Research Atlas overview"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24 16 5l10 19M10 17h12M6 27h20"/></svg><span>Research Atlas<span class="brand-sub">ACSAC 2026</span></span></a>
+    <nav aria-label="Analysis views" id="nav">
+      <a href="#overview">Overview</a><a href="#themes">Themes</a><a href="#agentic">Agentic AI</a><a href="#security">Agent security</a><a href="#directions">Research agenda</a><a href="#papers">Papers</a>
+    </nav>
+    <button id="theme-toggle" class="icon-button" aria-label="Switch color theme" title="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5 8.5 8.5 0 1 0 20.5 13.2Z"/></svg></button>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="loading" class="loading"><h1>Opening the research atlas…</h1><p>Loading verified papers and analysis.</p></div>
+    <div id="app" hidden>
+      <section class="intro"><div><h1 id="page-title">See the research.<br><span>Find your next question.</span></h1><p id="page-description">A source-checked view of security research, from the big themes to the papers behind them.</p></div><a class="audit-link" href="#quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 12 3 3 5-6M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/></svg><span>213 papers checked<span>View the data audit</span></span></a></section>
+      <section id="filter-section" class="filter-section" aria-label="Filter the paper collection">
+        <div class="filters"><label>Collection<select id="venue"><option value="all">Main + workshops</option><option>Main conference</option><option>Workshops</option></select></label><label>Focus<select id="scope"><option value="all">All research</option><option value="agentic">Agentic AI</option><option value="security">Security of agents</option><option value="application">Agents for cybersecurity</option><option value="other">Other autonomous systems</option></select></label><label class="search-label">Search papers<input id="search" type="search" placeholder="Title, abstract, author, or keyword…" autocomplete="off"></label><button id="reset" class="text-button">Reset filters</button></div>
+        <div class="filter-context"><span id="result-count" role="status" aria-live="polite"></span><div id="active-filters"></div><button id="export-filtered" class="text-button">Export selection</button></div>
+      </section>
+      <div id="view"></div>
+      <footer><span>ACSAC Research Atlas · Main conference & workshops · 2026</span><div><a href="#quality">Data quality</a><a href="#method">Methods & sources</a><a href="report.html" target="_blank">Analysis report</a><a href="data/papers-verified.csv" download>Verified CSV</a></div></footer>
+    </div>
+  </main>
+  <dialog id="paper-dialog" aria-labelledby="paper-dialog-title"><div class="dialog-toolbar"><span>Paper details</span><button id="close-dialog" class="icon-button" aria-label="Close paper details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div id="paper-detail"></div></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

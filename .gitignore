@@ -1,0 +1,31 @@
+# Track the generated research app and CSV datasets at the workspace root.
+# Original proceedings files and any unrelated root files stay local.
+/*
+!/.gitignore
+!/README.md
+!/*.csv
+!/research-atlas/
+!/scripts/
+
+# Original proceedings PDFs and website assets (root directories only).
+/pdfs/
+/assets/
+
+# Local dependencies, extracted paper text, embedding models, and caches.
+**/.venv/
+**/venv/
+**/node_modules/
+**/cache/
+**/__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local environment, review captures, and temporary files.
+.env
+.env.*
+!.env.example
+**/.impeccable/review/
+**/.openai/*.local.*
+/research-atlas/.openai/
+*.log
+*.tmp

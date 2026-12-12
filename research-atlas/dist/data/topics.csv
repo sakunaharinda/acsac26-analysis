@@ -1,0 +1,214 @@
+Paper ID,Title,BERTopic topic,Higher theme,Agentic AI,Agentic AI security,Role,Concepts
+12KwbNrwrsydPnMbHI49dc,5G Privacy in Practice: A Systematic Study of Identifier Protection,8,3,False,False,Outside cohort,Privacy; Security evaluation; Network security
+1Ul5paZ8kIGBF0PeJLZmJt,A Privacy-Preserving Framework for Sharing and Learning from Scarce Medical Video,2,0,False,False,Outside cohort,Privacy; Healthcare & biology
+6Kh4uAJPIqDJ2VMLjSS8er,A Quantitative Evaluation of Constant-Time Analysis Tools,4,6,False,False,Outside cohort,Security evaluation; Cryptography
+9LiSzluouyU9XpwONfeDh,A Real-World Testbed for Physical Protection Systems and a Study of Intrusion Detection in Practice,5,5,False,False,Outside cohort,Intrusion detection; Access control & authorization; Vulnerability discovery; Cyber-physical systems; Security evaluation; Network security
+QOvXLfoZMG8iaoO8xHY1T,A Tiered Access-Control Framework for Securing LLM Voice Agents on FHIR,3,2,True,True,Security of agents,LLMs; Access control & authorization; Healthcare & biology
+3ZFVewoodcdAnhE6IbNPAM,A2ABreak: Systematic Security Analysis of the A2A Protocol,6,1,True,True,Security of agents,LLMs; Agentic systems; Vulnerability discovery; Tool use & MCP; Multi-agent coordination
+6Ss7trnjFOg2xDK3f0BNvl,Accountability Without Control: Measuring the Agentic AI Policy Gap,0,1,True,True,Security of agents,Agentic systems; Memory & retrieval; Governance & human oversight
+5kbjB9x7qSC05Xfvnkh0nX,Achievement Unlocked: Let’s Get Hacked! An Empirical Study of Cybercrime in the Video Gaming Ecosystem,9,7,False,False,Outside cohort,Threat intelligence
+7nxlek2p3hoCfqyirryu7b,Address Translation Service for Confidential Computing,1,4,False,False,Outside cohort,Access control & authorization; Cryptography; Hardware & execution isolation
+5YfwnbtPhvQsWAmDAj3JQL,Agents of Chaos: A Systematization of Knowledge (SoK) on Malicious Attacks on Agentic AI Systems,0,1,True,True,Security of agents,LLMs; Agentic systems; Prompt injection; Provenance & evidence; Tool use & MCP; Multi-agent coordination; Memory & retrieval; Skills & supply chains; Governance & human oversight; Backdoors & poisoning; Web & browser security
+zUDbXw0zTEteKNEf06bwr,AMORT-V1: Checkpointed Post-Quantum Attestation for Industrial Controllers,1,4,False,False,Outside cohort,Security evaluation; Cryptography; Hardware & execution isolation; Recovery & revocation
+rdcI5TPcyVbVdvgrQREs2,An Evaluation of Agentic Cyber Frameworks for Pentesting Energy Grid Infrastructure,0,5,True,False,Agents for cybersecurity,LLMs; Agentic systems; Cyber-physical systems; Security evaluation; Memory & retrieval
+4VqF2SKtRO4YZWrBHHW6MK,An Experimental Evaluation of Multimodal Prompt Injection (MMPI) Attacks on Agentic AI Frameworks Across Foundation Models,0,1,True,True,Security of agents,Agentic systems; Prompt injection; Security evaluation; Tool use & MCP
+5F63UicuxE1BjCMEgZXy0u,An LLM-Driven Framework for System-Aware Attack Code Generation,-1,6,True,False,Agents for cybersecurity,LLMs; Agentic systems; Tool use & MCP; Multi-agent coordination; Recovery & revocation
+7csqKBIfqHoxLPu5jHNKZw,Analyzing Defensive Misdirection Against Model-Guided Automated Attacks on Agentic AI Systems,0,1,True,True,Security of agents,Agentic systems; Prompt injection; Security evaluation
+1NTD9DlGyyd7GseOUp1dZm,ANCHOR: Schema-Agnostic Threat Knowledge Graph Construction via Hybrid Ontology Discovery,-1,5,False,False,Outside cohort,LLMs; Privacy; Threat intelligence
+7cXkw1lkBg4SQNeAI4tgAG,Anomaly Detection Mechanism Based on ICSOnt (Ontology for Industrial Control Systems) Using Network and Endpoint Observations,-1,5,False,False,Outside cohort,Intrusion detection; Cyber-physical systems; Security evaluation; Detection & monitoring
+4iVhOJp6TvHthARZa9SERy,"Architectural Pitfalls in Malware Detection Models: Deconstructing and Hardening MalDozer, MaMaDroid, and DroidSIFT",2,6,False,False,Outside cohort,Malware & ransomware
+4wUAO45tftCxh34AX36wc0,Assessing Protein Redesign by General-Purpose Language Models to Inform Biosecurity,-1,8,False,False,Outside cohort,Healthcare & biology
+1tuNDMRGp2tdSfi6mUgoMh,"Auditing System-1 Models on Biosecurity-Relevant Benchmarks: Calibration, Selective Prediction, and Permutation Instability in a Non-Generative Model",0,8,False,False,Outside cohort,Security evaluation; Healthcare & biology
+5OSanY1I3QN10KB6qcrVVR,Authorization is not Execution: The confused-deputy attack surface in autonomous cyber-operation agents,0,1,True,True,Both,LLMs; Agentic systems; Access control & authorization; Cryptography
+3AsZf38DSRk6rZI1OaNBol,AuthRank: Scoring Source Credibility to Counter Poisoning in CTI LLM Pipelines,7,5,False,False,Outside cohort,LLMs; Backdoors & poisoning; Threat intelligence
+1iZqMV3EFn4iQd28ocqy02,Automated CTI Labeling from Telegram: Six Lessons Learned,7,5,False,False,Outside cohort,LLMs; Threat intelligence
+Ja45y8QI2xGwv592G03xM,Automatic Construction of VERIS A4-Aligned Cyber Incident Records from Indonesian Data Breach Narratives Using Large Language Models,0,8,False,False,Outside cohort,LLMs; Security evaluation
+2GaUxLfWteKIn9NwlQ1Nwa,AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering,-1,6,False,False,Outside cohort,Security evaluation; Malware & ransomware
+6C0AP70Betx7UWzMUbJ1Y8,Belief-Conditioned Game-Theoretic Graph Neural Networks for Adaptive Cyber Deception,0,1,False,False,Outside cohort,
+AiKKlNvCLZCWNvTOGoVdn,Beyond Reconstruction: Classification-Consistent Adversarial Defense,2,0,False,False,Outside cohort,
+4eNj8zte3ioMzA67xSOdFj,Binarization as an Attack Surface in Weightless Neural Networks,2,0,False,False,Outside cohort,Intrusion detection
+7fe5j2gvT3MtA0H9gEILzL,BioCyberEval: Evaluating Open-Weight LLMs on Cybersecurity Controls in Regulated Life Sciences,0,1,False,False,Outside cohort,LLMs; Access control & authorization; Security evaluation
+7no5Ql5tyyx8dczFzOPSNH,BitIDS: Utilizing the IDE Signal to Detect DUET Attack,-1,3,False,False,Outside cohort,Intrusion detection; Backdoors & poisoning
+1DSfy3MaQ9sY21M7aJcTZn,BlindStep: A Secure One-Step Kernel for Privacy-Preserving Collaborative Reasoning,1,4,False,False,Outside cohort,Privacy; Provenance & evidence
+5vee0hUhRtbj6udluHAqPz,Blurrier Is Not Always Safer: A Threat-Aligned Audit of Synthetic Face Privacy Interfaces,2,0,False,False,Outside cohort,Privacy; Security evaluation
+3icmFPtyq5HmjY6hWRi2s2,Brave New Browsing! Tracker Exposure under Browser-Agent Delegation,10,9,True,True,Security of agents,Privacy; Security evaluation; Web & browser security
+1hbSGux3l6vscu4BIX1e6A,Breaking the Code Guard: When Aggregate Metrics Hide Guardrail Failures,0,1,True,True,Security of agents,LLMs; Prompt injection; Healthcare & biology; Detection & monitoring
+5UUj74i5Lxy3kknWLxZywm,Bridging Cybersecurity Taxonomies: CAPEC-Mediated Representation Learning for CWE–ATT&CK Retrieval,-1,5,False,False,Outside cohort,Vulnerability discovery; Cyber-physical systems; Security evaluation; Hardware & execution isolation; Memory & retrieval
+44DDXsRV6TBOdLk2g3lonC,Building SPHERE: A Public Research Infrastructure for Reproducible Cybersecurity Experimentation,9,5,False,False,Outside cohort,Privacy; Cyber-physical systems; Security evaluation
+2Z3NM8e7HYiu4WZ3uv80YV,BUNDLERLOSS: Financial Attacks on ERC-4337 Bundlers,1,4,False,False,Outside cohort,Access control & authorization; Vulnerability discovery
+512ckpeNUbClMMvDZseyOP,Can We Trust the Neighborhood? Adversarial Robustness of Graph Neural Networks for Area-Level Health Prediction,-1,0,False,False,Outside cohort,Skills & supply chains
+4EoUudmospODRhG0qVqAaM,CARE: Continuous Activity-Based Recovery Evaluation for Disaster-Recovery Exercises in a Cyber Range,-1,8,False,False,Outside cohort,Provenance & evidence; Malware & ransomware; Memory & retrieval; Recovery & revocation
+3Cx4bX5rO932Kn6NblNUqz,CasperMAC: Securing FreeBSD Service Library via Mandatory Access Control,1,4,False,False,Outside cohort,Access control & authorization
+3kgAd7EJc3iWNIonuzTYQ7,CHAGent: Context-Aware Human-Centric Access Control Policy Generation,0,1,False,False,Outside cohort,Access control & authorization
+17SnRjx59aOplKQpMK6Kwm,Chaos: How Websites May Disrupt Browser Extensions?,10,9,False,False,Outside cohort,Privacy; Web & browser security
+3vpBy2atwQ4ul6mATnaMef,Characterizing AI-Human Misalignment in Security Alert Triage: A Large-Scale Empirical Analysis of the Microsoft GUIDE Dataset,-1,5,False,False,Outside cohort,LLMs; Agentic systems; Threat intelligence
+5oyMkGbLZFYBRUQGlI62MZ,"Cheap to Generate, Expensive to Verify: Human–Agent Allocation in Detection Engineering",0,1,True,False,Agents for cybersecurity,
+3HwCWLxRtPNyepLJwXSfFT,Chinese NGCC Algorithms: The First Week of AI Cryptanalysis,0,1,False,False,Outside cohort,Agentic systems; Cryptography; Recovery & revocation
+7CkG8URHJxJVSRVelttB0f,Claim-Conditioned Evidence Contracts for Cyber-Physical Security Research,-1,2,False,False,Outside cohort,Cyber-physical systems
+WAfDdf5GRctfDiWcgbqgX,ClobDoc: Bending Reality to Prevent DOM Clobbering,10,9,False,False,Outside cohort,Privacy; Vulnerability discovery; Web & browser security
+OMRl3lOpSffkmYovmVbJn,Closing the Sim-to-Real Gap: An Evaluation Framework for Autonomous Cyber Defense Configuration of Commercial EDR,0,1,False,False,Other autonomous security,LLMs; Security evaluation
+60TplkdNbp2HwwgmmgYcWo,Clouds with Cracks: Uncovering and Securing Hidden Access Control Flaws in IoT Cloud Platforms,3,2,False,False,Outside cohort,Access control & authorization; Vulnerability discovery; Security evaluation
+3NAc0n4BzWygEPjtoSuJSp,"Cloud–Edge Security Analytics for Log-Based Incident Detection, Classification, and Controlled Response",-1,5,False,False,Outside cohort,LLMs; Intrusion detection; Memory & retrieval; Detection & monitoring
+2yW1T05o1icLKCsNaMnHaG,Code Execution Relocates the Threat Model in Agentic MCP Systems,-1,6,True,True,Security of agents,LLMs; Agentic systems; Prompt injection; Tool use & MCP; Backdoors & poisoning
+62ucCSeTiOYPty2uvElO1H,Constructing a Tamper Evident Synthesis log for Benchtop DNA Synthesisers,1,4,False,False,Outside cohort,Hardware & execution isolation
+301fvZuZ3auGEEJCDaQmMy,Cost-Effective Auditing of Adversarial AI Agent Behavior from Agent Traces,0,1,True,True,Security of agents,LLMs; Agentic systems; Security evaluation; Multi-agent coordination; Detection & monitoring
+3SjIJlY26x39bseAO73KoL,Cross-Dataset Safety Evaluation of Open-Weight Language Models,0,1,False,False,Outside cohort,
+4Aan73heiRdXtaLPaypVCa,Crypto-Agile DICE for Securing Automotive Environments,1,4,False,False,Outside cohort,Cryptography; Recovery & revocation
+6ifoHBsXYw3Lobybh2SxmI,CTF5G: Towards an Immersive Cloud-Based Capture-The-Flag Platform for 5G Network Security,-1,5,False,False,Outside cohort,Vulnerability discovery; Network security
+1WFgwHNxu3FUlP2PWDhNuD,CURE: Recovering Persistent Multi-Agent State After Agent Compromise,11,8,True,True,Security of agents,LLMs; Agentic systems; Provenance & evidence; Multi-agent coordination; Memory & retrieval; Recovery & revocation
+5Z8f8oG6kZGdZLfqz004yX,Cyberbiosecurity Threats to Portable Genome Sequencers,9,2,False,False,Outside cohort,Privacy; Vulnerability discovery; Cyber-physical systems; Healthcare & biology
+7kqQUa0ZEqSLxeHbGfFi0h,Cyberbiosecurity: Understanding the Multidimensional Paradigm Shift Presented by Internet-Accessible AI-Enabled Digital Biology Laboratories,9,2,True,True,Security of agents,Agentic systems; Vulnerability discovery; Healthcare & biology
+2IT6SXy2ag2oFB65o0zzye,DAM: Dual-DPO Adversarial Multimodal Jailbreak Attacks on MLLMs via Contextual Camouflage,12,0,False,False,Outside cohort,LLMs; Detection & monitoring
+6IMQK6IJGVx2Oyle3vhqrT,DEFEAT: Stitching Fragmented File I/O Contexts for Early Ransomware Detection,-1,5,False,False,Outside cohort,Provenance & evidence; Malware & ransomware; Cryptography
+337XwXbYGBYYOZaCJITuDJ,Design and Early Integration of a Reconfigurable Hardware-in-the-Loop Testbed for Advanced Reactor Cybersecurity,3,5,False,False,Outside cohort,Security evaluation; Hardware & execution isolation
+2aTbMJ94cyysq7hStmrBfG,Detecting Implicit Anomalies in Mined ABAC Policies via Heterogeneous Graph Representation Learning,6,5,False,False,Outside cohort,Intrusion detection; Access control & authorization; Security evaluation; Skills & supply chains; Detection & monitoring
+6l9ORcWByQyuSGh3v7EBzE,Devil-in-FPGA: Coherent Trojans in Reconfigurable Heterogeneous Systems,1,4,False,False,Outside cohort,Hardware & execution isolation
+7weHAE3Blav1MK97QH3EZi,Devilray: A Reconfigurable Adversarial Baseline for Revealing Blind Spots in Fake Base Station Detection,2,0,False,False,Outside cohort,Network security
+5jXmkZEBJzVFoO99RS0Nin,Does Control State Improve Timing-Based Anomaly Detection in PLCs? An OpenPLC Replication,-1,1,False,False,Outside cohort,Intrusion detection; Detection & monitoring
+2AdcsuJG9MoqDXOhQufZDR,Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage,0,8,False,False,Outside cohort,LLMs; Security evaluation
+OnWfvhsDTnh2FODqv2gxX,DPSpan: An LLM-Based Framework for Differentially Private User Queries,13,4,False,False,Outside cohort,LLMs; Privacy
+01G8EJgaXgivysVWOGUoyv,Early Detection of Distributed Backdoors in Multi-Agent LLM Systems: A Characterization Study,0,1,True,True,Security of agents,LLMs; Agentic systems; Multi-agent coordination; Cryptography; Backdoors & poisoning
+4flHAyCcYQvRpM3O5QDfjs,Empirical Measurements of Internet-Exposed Unencrypted Medical Images: DICOM Detection Techniques and Analysis,-1,2,False,False,Outside cohort,Privacy; Healthcare & biology
+2kzkyiRMg029el3QqjgMll,ESCAR: Manifest-Bound Effect Authorization for Untrusted Agent Code,6,1,True,True,Security of agents,LLMs; Access control & authorization; Provenance & evidence; Skills & supply chains
+JuImhQBDe6xc0rmdoaST3,Evaluating the Effect of Honeytoken Placement on Autonomous Pen-Testing Agents,-1,5,True,False,Agents for cybersecurity,LLMs; Security evaluation
+KjwfFEg5Zg2pu874eOeMb,Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks,-1,6,True,True,Security of agents,LLMs; Agentic systems; Vulnerability discovery; Tool use & MCP; Backdoors & poisoning
+1o9rwGv8pzGoceGkqfc3CN,Exploiting the Lightning Network for Cross-Layer Deanonymisation of Bitcoin Nodes,1,4,False,False,Outside cohort,Privacy; Cryptography
+64U1G0oxJtdJf4INboemP7,Exploiting Wi-Fi Fingerprints for Practical Device Localization and Tracking in Public Environments,8,3,False,False,Outside cohort,Vulnerability discovery; Network security; Hardware & execution isolation
+4EkAnjTTkKme7gRYQoN0bu,Exploring Early Vulnerability Analysis via Automatic Identification of Vulnerability-Introducing Commits,4,6,False,False,Outside cohort,LLMs; Vulnerability discovery
+QfFAd8b1PsYde4PZysbA4,Extending Cowrie: An LLM-Powered Hybrid Approach to Realistic SSH Deception,6,5,False,False,Outside cohort,LLMs
+2CrjoMM7zP9bOg508YAzqy,FedShard: Privacy-Preserving and Byzantine-Robust Federated Learning via Gradient Sharding,13,4,False,False,Outside cohort,Privacy; Federated learning
+2G9xLmsQWqsctOWtRfb7xg,Finding Memory Leaks in C/C++ Programs via Neuro-Symbolic Augmented Static Analysis,1,6,False,False,Outside cohort,LLMs; Software analysis
+6bk9hlljSSh0M84FcVsNxr,FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks,0,1,False,False,Other autonomous security,Security evaluation; Skills & supply chains; Reinforcement learning
+4Z6vhe0yhUCgt6BlLL3rCp,For Your Eyes Only: Efficient Isolation of High-Assurance Cryptography,1,4,False,False,Outside cohort,Cryptography
+2QGjzG7uj8GobbIbv1xoew,From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence,3,2,False,False,Outside cohort,LLMs; Vulnerability discovery; Memory & retrieval; Threat intelligence
+2u5qZwzRqlQ2nO3oDUO6mW,From Third-Party to First-Party: Measuring and Protecting Against Modern Web Tracking Mechanisms,10,9,False,False,Outside cohort,Privacy; Web & browser security
+5gchqC7B8QqotCvrjVNvWB,Garlic in a Box: I2P Network Emulator,1,4,False,False,Outside cohort,Security evaluation; Skills & supply chains
+3CdNdEsVHasU1Xm4bvSrS,Ghost in the Registry: Proactive Threat Intelligence for LLM-Hallucinated Browser-Extension Attacks,10,9,False,False,Outside cohort,LLMs; Agentic systems; Malware & ransomware; Skills & supply chains; Web & browser security; Threat intelligence
+3dmmPRi48bzMLdsGOIMW6T,GMSA: A Geometric Momentum and Subspace Analysis Framework Against Model Shuffle Attacks in Differentially Private Federated Learning,13,4,False,False,Outside cohort,Privacy; Security evaluation; Federated learning; Backdoors & poisoning
+446dXV6HcyNENkm50kQkaQ,Graspic: Grasping the Momentum of Forming SSH Attack Phenotypes Toward Agentic Defense,0,1,False,False,Other autonomous security,Agentic systems
+1YUWJa65fKVYoHXydq0q5O,Homomorphic Encryption and Time Series Synthesis of Blood Glucose Data using Two Approaches,3,2,False,False,Outside cohort,Privacy; Cryptography; Healthcare & biology
+3Mc6mjZAW8SfAV8wb3PzB0,"Houston, We Have a Bug: A Cross-Layer Analysis of Vulnerability Management in Satellite Software",4,6,False,False,Outside cohort,Vulnerability discovery; Security evaluation; Governance & human oversight
+51XW3BHq7imAbQWBBUEyRa,"I Don’t Care How You Hide It, I Care What You Do: Runtime Detection of Malicious ML Models",-1,1,False,False,Outside cohort,Software analysis
+4bkKQApnYQbCOOBh5F6IQS,ICtoolS: Fingerprinting ICS Tools to Characterize Honeypot Interactions,7,5,False,False,Outside cohort,Cyber-physical systems; Network security; Threat intelligence
+1HEGWRo36Kw3mDfHFZx2YL,Implicit Control-Flow Integrity: Efficient Runtime Security for Embedded Devices,1,4,False,False,Outside cohort,Cryptography; Hardware & execution isolation; Software analysis
+3Boy68C0uv5SkJZwQzgUiK,In-Domain Evaluation of Embedding Configurations for Cybersecurity Tabletop Memory Retrieval,0,8,False,False,Outside cohort,LLMs; Security evaluation; Memory & retrieval
+1CtyDC2X4jJxxWwghC9xtQ,Interrupt-Driven Active Root of Trust on MPU-Enabled Cortex-M Microcontrollers,1,4,False,False,Outside cohort,Hardware & execution isolation; Recovery & revocation
+31Z8MX9T9nnqrQRHHqk35G,"Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",5,5,False,False,Other autonomous security,Agentic systems; Multi-agent coordination; Threat intelligence
+3BXYcd87LKlu09xjYq2fEa,IRMA: Reducing I/O Tax in Confidential Computing with RDMA,1,4,False,False,Outside cohort,Cryptography; Hardware & execution isolation
+6Wk5Y44hGr9szm7NjvVljL,"Judging the Action, Not the Agent: Evaluating Zero Trust Policy Decision Points for AI Agents",0,1,True,True,Security of agents,LLMs; Agentic systems; Provenance & evidence
+3egAKavealhSlpzPoNA719,Jurisdiction-Aware End-to-End Auditing of Mobile Health Privacy,3,2,False,False,Outside cohort,Privacy; Access control & authorization; Governance & human oversight
+5DjhlQsx6wpEbC6LidixkZ,Kekule: Fuzzing Hypervisor Virtual Devices via Dependency-Edge-Covering Seed Gadgets,4,6,False,False,Outside cohort,Vulnerability discovery; Hardware & execution isolation; Skills & supply chains; Software analysis
+1BUh0FAkELb0euUAyHQakt,Know Your Agent: Reconnaissance-Driven Pentesting of AI Agents,0,1,True,True,Security of agents,Prompt injection; Security evaluation
+1AfhkHlcip5fWaKYIKC90U,LARES: Host-Centered Lateral Movement Detection via Inductive Graph Reasoning,-1,5,False,False,Outside cohort,Provenance & evidence
+2ftnALkhHCDxvmIUX1qbBs,LFreeDA: Label-Free Drift Adaptation for Windows Malware Detection,2,6,False,False,Outside cohort,Security evaluation; Malware & ransomware
+4Vph6JjHLW4n1prHRZUBeQ,Lightening Paper: Unified Medical Device Cybersecurity: Global Regulatory Compliance through IEEE 2621 Certification,3,2,False,False,Outside cohort,Cyber-physical systems; Healthcare & biology
+6r2f5xdKNbMpKklfjqYH6r,LLM-Simulated Vendors for Rehearsing Cyber Threat Intelligence Collection: Construction and Evaluation of a Telegram Spam Vendor Simulator,7,7,False,False,Outside cohort,LLMs; Threat intelligence
+5VCEAZZO9VsqbUB5RAajsn,Localizing Vulnerabilities under Function Inlining Toward Precise Binary Patching,4,6,False,False,Outside cohort,Vulnerability discovery; Memory & retrieval
+2PcaUpq5MY0z1zVTMjP6fZ,LOCI: Enabling Shared Memory for Confidential Computing on AMD SEV-SNP,1,4,False,False,Outside cohort,LLMs; Access control & authorization; Hardware & execution isolation
+58CUVYeWOPNZmvVm9Fxe4c,MAGNET-BENCH: A Benchmark for Model Attribution Across Image Generator Genealogies,11,8,False,False,Outside cohort,Security evaluation; Provenance & evidence
+6tbw9rQbyjfn4p2tm9gJMz,Mapper-Free Refusal Bypass Across Open-Weight Architecture Variants,12,0,False,False,Outside cohort,
+QVuv8r9HJbdgp6y0I6bKN,MARIO: Multi-Stage Adapter for Reducing Privacy Leakage in Split Learning through Representation Exposure Control,2,0,False,False,Outside cohort,Privacy; Healthcare & biology
+5d4Z9UEspFB1WdRPvXfsJI,Measuring the Wrong Thing: Validity Threats in CTF-Based IDS Evaluation,5,5,False,False,Outside cohort,Privacy; Intrusion detection; Security evaluation
+15jXe5Fn9sfp4GeWs03K12,Med-ASLR: Memory-Efficient Differentiated Address Space Layout Randomization for Resource-Constrained IoT Devices,1,4,False,False,Outside cohort,Skills & supply chains
+15dtGIUwQzcasc5MAf7JsB,"MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",11,8,True,True,Security of agents,Access control & authorization; Security evaluation; Provenance & evidence; Memory & retrieval
+5SSzy0jkTQ9atXVO12UQ2P,MPAMGuard: Hardware-Assisted Cache Partitioning Against Last-Level Cache Side-Channel Attacks on Arm Virtualized Platforms,1,4,False,False,Outside cohort,Hardware & execution isolation; Web & browser security
+4KNzGJPuIA8Yrikth0cpFy,MTPkgScan: A Metamorphic Testing Framework for Package Malware Scanners,4,6,False,False,Outside cohort,LLMs; Malware & ransomware
+6bpOMzWirI3DL8QmYBMu6j,Neural Channel Attacks: Covert Data Exfiltration Through ML Models in Network-Isolated Environments,2,0,False,False,Outside cohort,LLMs; Privacy; Backdoors & poisoning; Detection & monitoring
+1gAkngENiTqiC0GthePWxf,NGeniusFuzz: LLM-Driven Protocol Masquerading Fuzzing for Black-box 5G Core Network,4,6,False,False,Outside cohort,LLMs; Vulnerability discovery; Network security; Skills & supply chains
+2igSQCd6LLybGuyj3xiPcW,No One Model to Rule Them All: A Quality-Adaptive Ensemble Defense Against Quality-Shift Adversaries in Deepfake Detection,12,0,False,False,Outside cohort,Security evaluation
+64rBFBQU4waZa6f6M6jsx4,"No Tier Wins Everywhere: Benchmarking Rules, Classifiers, a Judgment Model and an LLM as Security Detectors for AI Agents",0,1,True,True,Security of agents,LLMs; Prompt injection; Provenance & evidence; Detection & monitoring
+5XrcE20TMLO141sBLHkiAP,On the Vulnerability of Lane Detectors to Physical Shadow Attack,-1,3,False,False,Outside cohort,Vulnerability discovery; Security evaluation
+4xbSnf9p8WvlTAPJZmjR6q,Open Margins: Evaluating Limits of PBAD Against Sensor Spoofing,-1,3,False,False,Outside cohort,Cyber-physical systems; Hardware & execution isolation
+5KriG4IVwBe8sB3td1VBxv,OSITWATCH-TG: Towards CTI Knowledge Graphs from Telegram Cybercrime Market Communities,7,5,False,False,Outside cohort,LLMs; Threat intelligence
+WajYDBOg4w6ldnn2WSAin,Oximoron: A Vulnerability Assessment of Over-the-Counter Pulse Oximetry Devices,3,2,False,False,Outside cohort,Privacy; Access control & authorization; Vulnerability discovery; Cyber-physical systems; Network security; Healthcare & biology
+2V9HNc0SKnyqRTiz2L4Nmw,Patched but Unreleased: A Coordinated Medical-Imaging Disclosure Without a Fixed Version,-1,2,False,False,Outside cohort,Vulnerability discovery; Healthcare & biology
+7zIRr4KXIaaBsn24oYEDiQ,PatchIsland: Orchestration of LLM Agents for Continuous Vulnerability Repair,4,6,True,False,Agents for cybersecurity,LLMs; Agentic systems; Vulnerability discovery; Security evaluation
+6LrrZPtJKaxIJTJqhhkpM1,Pedagogical Friction in Password Creation,-1,7,False,False,Outside cohort,Privacy
+47BXaxgIYEZbDqy9vke4E2,Personalization and Pretext Fit in LLM-Generated Spear Phishing,5,7,False,False,Outside cohort,LLMs; Web & browser security
+6hCzABkmC0S9J0Rnikslae,PG-DSL: Physics-Grounded Admission Checking for MCP-Controlled CPS Tools,-1,8,True,True,Security of agents,LLMs; Agentic systems; Intrusion detection; Cyber-physical systems; Tool use & MCP
+5UdwTdflRTDhZoYhecyHRp,PHI Gap Analysis under HIPAA: A Norm Model Approach,3,2,False,False,Outside cohort,Privacy; Web & browser security
+3c0bVPSOSCQuUoCQKYHszS,Phoebus: Automated Cross-Browser Differential Testing for Uncovering Security and Functional Bugs,10,9,False,False,Outside cohort,Web & browser security
+4HnSV7nkClbQEpNL9Dg6xw,Physical Navigation Sabotage: Trusted-Input Attacks on Robot Navigation,0,3,False,False,Outside cohort,Cyber-physical systems; Network security
+3syd408gxXZRBOsVf8hY7H,Physiological Linkage Attacks Against Visually Obfuscated Videos Using rPPG,2,0,False,False,Outside cohort,Privacy
+mBfCIBOnYMnKeFXRXJ4WT,PolicyEngine: A Defensive Framework Against Cross-Channel Location Validation in Android Stalkerware,8,3,False,False,Outside cohort,Privacy; Access control & authorization; Network security; Memory & retrieval
+651hnz07yjBl0IkEMSB1h1,"Post-Quantum IKEv2 Against Two Independent Peers: Conformance, Cost, and an Underdetermined Boundary",1,4,False,False,Outside cohort,Security evaluation; Cryptography
+5IZNLab3o3vU3SI5Wnoz1I,PQ-ZK-eSIM: Post-Quantum Zero-Knowledge Identity Authentication for eSIM,1,4,False,False,Outside cohort,Privacy; Cryptography; Hardware & execution isolation
+1oxA5QFjOEmZLynbqOkeu1,Pre-Execution Rules-of-Engagement Enforcement for Autonomous Offensive Cyber Agents via Sound Task-Footprint Analysis,0,1,True,True,Both,LLMs; Access control & authorization; Governance & human oversight
+5kvXY5bKBydOQHeAKviMl0,Preprocessing Gap Attacks: Exploiting Pipeline Heterogeneity in Vision-Language Retrieval,12,0,False,False,Outside cohort,Vulnerability discovery; Memory & retrieval
+4pWN815iH0W18MjGzM5xeq,Privacy-Preserving Distributed Virtual Network Embedding,1,4,False,False,Outside cohort,Privacy; Security evaluation
+3yYuKU6HgDwTsOTsPmxUQD,PrivBLE: Private Pre-Connection Discovery for Bluetooth Low Energy,8,3,False,False,Outside cohort,Cryptography; Hardware & execution isolation
+3VimmetYBlFtyrCJWRrm9i,"PROACT: Provenance-Aware, Evidence-Grounded Authorization for Edge-Agentic IoT Systems",-1,2,True,True,Security of agents,Agentic systems; Access control & authorization; Provenance & evidence
+5XPOr1NQ7PC9UxSdfPY3MC,"Public, Identifiable, and Effectively Immutable: Ethical Lessons from Research on arXiv",9,7,False,False,Outside cohort,
+2p2YWgSlcLe1jdEZEaB38L,QUACK! Making the (Rubber) Ducky Talk: A Systematic Study of Keystroke Dynamics for HID Injection Detection,0,1,False,False,Outside cohort,
+5NJKvJfjvyaSpBwmtQHdEf,Quantifying and Prioritizing Stealthy Source-Manipulation Threats Against Multi-Source Anomaly Detectors,-1,8,False,False,Outside cohort,Security evaluation
+2rA45Ek8vMJS7MhPis5rCs,Quantization Does Not Undo Abliteration: A Measurement Study of Refusal in Compressed Language Models,0,0,False,False,Outside cohort,
+1bpB19y8GHYEmh6QqSvduZ,R+R: Revisiting LLM-Based Binary Name Recovery for Real-World Malware Analysis,2,6,False,False,Outside cohort,LLMs; Vulnerability discovery; Malware & ransomware; Recovery & revocation
+5Pb1gMnYhd9C0dgITRjLi4,R+R: TTP-WorkBench: A Reproducibility Framework and Benchmark for TTP Extraction From Cyber Threat Reports,7,5,False,False,Outside cohort,Security evaluation
+3Os0Xs0XVw9c7pmy4Q5iCv,RAVEN: A Self-RAG Based Agent for Threat Classification and Response,5,5,True,False,Agents for cybersecurity,Agentic systems; Vulnerability discovery; Memory & retrieval
+4EFDlk7QXRXTDYIpEIoMX0,Recording-Aware Evaluation of Multimodal OT Intrusion Detection,5,5,False,False,Outside cohort,Intrusion detection; Cyber-physical systems; Security evaluation
+2BsTY80KgNHkYEyQZMHhEy,Replaying Agent-Security Benchmarks: An Effect-Level Artifact Audit of AgentDyn,11,8,True,True,Security of agents,Security evaluation; Tool use & MCP
+7pdlyKvtirtWnBO670Vi68,Rethinking Secure Patient Discovery: Matching Federation with Fine-Grained Consent,3,2,False,False,Outside cohort,Security evaluation; Cryptography; Healthcare & biology
+4iTRBIzAlaFJ3YHGxyZS49,Reviewed but Not Reviewable: Runtime Instruction Relocation in AI Browser Extensions,6,9,True,True,Security of agents,Web & browser security
+4lyzzmnslVxIGKx4eCehZT,RFC2Probe: Specification-Grounded Exploration of Stateful Network Services with Small Open-Weight LLM Agents,6,6,True,False,Agents for cybersecurity,LLMs; Agentic systems; Vulnerability discovery; Threat intelligence
+7rHImh6EogQGsnenz5s4j5,Robustness of Biomedical Foundation Models Under Benign and Malicious Fine-Tuning,-1,0,False,False,Outside cohort,Healthcare & biology
+51Kc6WoKrMdXbPLayJFIdr,RoomLock: Fine-Grained Trusted-Place Device Authentication with Ambient WiFi Fingerprints,8,3,False,False,Outside cohort,
+16CH7c7r9BqpEFgkjz9Pis,SafeLink: Uncertainty-Aware Mobile Phishing Defense with a Stabilized LLM-Assisted Agent,0,1,True,True,Both,LLMs; Prompt injection; Web & browser security
+utBUclAZ26XMIH0mnS5Hx,Safety-Aware Security Assessment of a Fielded Radiation Detection Device: The FLIR identiFINDER2,3,2,False,False,Outside cohort,Hardware & execution isolation
+iuJJdWG7tgR1tKVS22Hwn,"Scaling Up: IoT Ecosystem Forensics via Coupled State Machines, Applied to Smart Scales",3,2,False,False,Outside cohort,Vulnerability discovery; Cryptography
+1yE3xsIaB5Atx68jwh3moB,SEAgent: Securing Computer-Use Agents via Intent-Aware Static Access Control,6,1,True,True,Security of agents,LLMs; Agentic systems; Access control & authorization; Security evaluation
+4xCea8uIVG6ub7WptjnbwT,SecMig: Efficient and Secure Migration for SEV-SNP Confidential VMs via VMPL-Based SVSM,1,4,False,False,Outside cohort,Cryptography; Hardware & execution isolation
+VTB56cvZjO9btot9E3V1f,Second-Order Deception: Behavioral Influence Across Human-Agent Attack Systems,0,1,True,False,Agents for cybersecurity,LLMs; Provenance & evidence
+78PY9fuydfWzT6uK9eV0J3,Security Analysis of NMEA 2000 Fast Packet Protocol in Maritime Control Systems,8,3,False,False,Outside cohort,
+4WPyDa1qym3WU5mTiyNeMo,"Security of Biomedical Large Language Models: Threats, Defenses, and Open Challenges",-1,0,False,False,Outside cohort,LLMs; Privacy; Vulnerability discovery; Healthcare & biology; Memory & retrieval; Backdoors & poisoning
+cQz1zXQM0nMxxgOKeGLS2,Seeing Is No Longer Believing: A Security and Forensic Evaluation of Generative Video Platforms,2,0,False,False,Outside cohort,Privacy; Governance & human oversight
+2JvkML2tP5Hxkow3kpV9Ei,Seeing Membership in Federated Learning: Visual-Statistical Trajectory-Based Membership Inference Attack,12,0,False,False,Outside cohort,Privacy; Federated learning
+4Mo73u0ui1fEZ1hRIOkFpb,Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces,0,1,True,False,Agents for cybersecurity,LLMs; Vulnerability discovery
+65NhtnMFH9IxTd0NMdfNiK,"Share the Indicators, Not the Victim: Revocably Anonymous CTI Sharing with DACTIE",1,4,False,False,Outside cohort,Cryptography; Threat intelligence
+16TtX8OeiYeJuQAz2BHvhL,Shuffling for Safeguarding (SfS): Replay Protection in Wireless Broadcast Systems,8,3,False,False,Outside cohort,Network security; Cryptography
+6Wxhwtd3kRatKTD570pFg7,Silence Scores as Clean: Forensics Need Evidence Beyond the Agent's Reach,11,8,True,True,Security of agents,Agentic systems
+2ucjRYDJyU4BWMlIjNAaaU,Simulating Attackers with Cognitive Biases using Reinforcement Learning,0,1,False,False,Other autonomous security,Reinforcement learning
+5TEGRt9nGlSVG1uI28Mwxn,SkillMutator: Benchmarking and Defending Language-and-Code Cross-Modal Attacks on LLM Agent Skills,0,1,True,True,Security of agents,LLMs; Agentic systems; Prompt injection; Security evaluation; Skills & supply chains
+1yzObnb0gJrVu596p3ndJh,SneakBench: A Benchmark for Evaluating Large Language Models on Authentication and Authorization Bugs in Firmware Binaries,4,6,False,False,Outside cohort,LLMs; Access control & authorization; Vulnerability discovery; Security evaluation
+6UVjCub038gaudKqWFH01l,SoK: Ten Years of Dark Jargon Detection and Interpretation from an NLP Perspective,7,5,False,False,Outside cohort,Threat intelligence
+1pPMZ40mMFHzMeD7rAnXCj,"StealthCup 2025: An IT/OT Intrusion Dataset from a Live, Evasion-Focused Security Exercise",5,5,False,False,Outside cohort,Security evaluation
+2LtfOxWBG9qmr3WY7pX7jV,StravaGANte: A Generative Solution for Endpoint Privacy Zones Disclosure,13,3,False,False,Outside cohort,Privacy; Security evaluation
+7LNswLAhCgj7uB4dX3pAep,StructRisk: Structured Post-Fuzz Ranking for High-Value Vulnerability Prioritization,4,8,False,False,Outside cohort,LLMs; Vulnerability discovery; Security evaluation
+rpx0DJfl1bqTuIcHRo5UY,Substring Refusal Detection Fabricates Safety Effects under Quantization,0,0,False,False,Outside cohort,LLMs
+1GVONiKrUZaWssIqTUghOq,"SweetTooth: A Security Analysis of Regulated, Over-the-Counter Diabetes Monitoring Devices",3,2,False,False,Outside cohort,Vulnerability discovery; Cyber-physical systems; Network security; Healthcare & biology
+3IazNzEX6vIEn0R4Y75rtU,SWIFT: Robust Code Watermarking via Structural Canonicalization and LLM-Based Rewriting,-1,4,False,False,Outside cohort,LLMs
+4860LFq3zNTwY9Qk8Kh3GG,TaintRadar: Semantic-Aware Taint-Style Vulnerability Detection via Augmented Code Property Graphs,-1,6,False,False,Outside cohort,Vulnerability discovery; Security evaluation; Software analysis
+6f8pCjcRZfCKu6PpBsywnb,TBMGNN:Transferable Bot Detection Method Based on Multi-View Graph Neural Networks,-1,5,False,False,Outside cohort,Network security
+4kgUlikkK06eOi39tAQyTB,The Contextual Factors that Influence Perceived Misuse of Smart Home Devices,-1,7,False,False,Outside cohort,Privacy; Access control & authorization
+42fWIk1kaGQkANsma05yYH,"The Devil Wears Markdown: Detecting Malicious Intent Hidden in AI Agent Skill Instructions through Hybrid Static, Dynamic, and Agentic Analysis",0,1,True,True,Security of agents,LLMs; Agentic systems; Skills & supply chains
+pTEcDUVbBn1ugPgXyFEDg,The Devil’s Whisper to Agents: Unveiling and Formalizing Training-Free Backdoor Attacks Across the MCP-Enabled Agent Execution Lifecycle,0,1,True,True,Security of agents,Tool use & MCP; Backdoors & poisoning
+3zMweMXpZkuKDYmpHre82X,The Genome Has No Refusal Layer: A Study of Attacks on Genomic Language Models,-1,0,False,False,Outside cohort,LLMs; Vulnerability discovery; Healthcare & biology; Skills & supply chains; Backdoors & poisoning; Detection & monitoring
+6QbRl0QBXiVKaxxuh9BtYF,The Limits of Information-Flow Control Enforcement for Agentic Systems,0,1,True,True,Security of agents,Agentic systems
+4ICrx0WyfEjgoE6Zr1p2JJ,"The Model Proposes, the Toolchain Decides: Auditing LLM-Generated Fuzz Harnesses",4,6,False,False,Outside cohort,LLMs; Security evaluation
+5LfyiLQ3SNbBWGkICVn4Ku,The Y2K38 Timestamp Rollover: What is it and Why is it a Significant Patient Safety Problem?,3,2,False,False,Outside cohort,Healthcare & biology
+6nVKrT4N7q98D8FlELB4YX,Threat Modeling in the Healthcare Sector,9,2,False,False,Outside cohort,Healthcare & biology
+4uJ9fTdshI48dpSKBkvaLH,Three Months to Flip One Bit: Upstreaming Replay Support for Hardware Entropy on ARM,1,4,False,False,Outside cohort,Hardware & execution isolation
+7cIxVYlE5HR76Y7wwgijQt,TIBlender: Early-Warning Threat Intelligence from Cross-Platform Social Media Evidence,7,5,True,False,Agents for cybersecurity,LLMs; Agentic systems; Vulnerability discovery; Multi-agent coordination; Threat intelligence
+XbDZPmxX8ngxg93daTtFJ,"TopoIntent: Compiling Security Intent into Executable, Compliance-Checked Network Topologies",0,2,False,False,Outside cohort,Security evaluation; Memory & retrieval
+6oFxB4MqrXLESuQtlbNxqa,Towards Reliable Local Security Agents: Verifiable Post-Training for Linux Privilege Escalation,-1,1,True,False,Agents for cybersecurity,LLMs; Agentic systems; Security evaluation; Reinforcement learning
+dyTV5vWMvdUvZvazXxAbx,TRACE: Topology-Aware Graph Contrastive Learning for Resilient Intrusion Detection,-1,5,False,False,Outside cohort,Intrusion detection
+54MYxcWdKGtjgI3Q0HbwxJ,TRACE: Traceable Retrieval-Augmented Criteria-Based Evidence for Robust Vision-Language Model Safety Guardrails,12,1,False,False,Outside cohort,LLMs; Security evaluation; Provenance & evidence; Memory & retrieval; Detection & monitoring
+3J2Kc84zYOIZR32FBF96Ce,TRACE: Unmasking AI Attack Agents Through Terminal Behavior Fingerprinting,0,1,True,True,Both,Prompt injection
+43JxgkgZGLLO9gppHouYMm,TRACER: a Threat-Aware Reinforcement-Learning Agent using Clustering Ensemble Rewards for Intrusion Detection,2,5,False,False,Other autonomous security,Intrusion detection; Vulnerability discovery; Network security; Reinforcement learning
+5DLg7pu6kYS9YL6kSSe5lx,Trapped by Their Own Light: Deployable and Stealth Retroreflective Patch Attacks on Traffic Sign Recognition Systems,-1,3,False,False,Outside cohort,
+sZ0tSDMwGJb9RAErDmEaf,TriProbe: Defending Federated IDS Against Composite Backdoors,13,0,False,False,Outside cohort,Intrusion detection; Network security; Federated learning; Recovery & revocation; Backdoors & poisoning
+4I25thBMAeynJFCwehaw9m,TwinGuard-Lite: A Rule-Based State-Admission Gateway for Generative Patient Digital Twins,11,8,True,True,Security of agents,Provenance & evidence; Healthcare & biology; Memory & retrieval
+7LHUVZoUbgnB6VvBtlSF0g,Unlearning Disruption Attack: Adversarial Poisoning Against Federated Unlearning,2,0,False,False,Outside cohort,Privacy; Vulnerability discovery; Recovery & revocation; Backdoors & poisoning
+6PC075jRHrJN86w1A2CDxe,User-Involved Security,9,7,True,True,Security of agents,Agentic systems
+342pqai9TOsFQiqbBpg9Mf,VeCoDI: Verifiable and Confidential DNN Inference on Low-End Edge Devices,1,4,False,False,Outside cohort,Hardware & execution isolation
+GfKbXBzhmdeViPjmffEdA,WallaVy: Defending C++ Virtual-Call Hijacking in WebAssembly with Multi-Memory,1,6,False,False,Outside cohort,
+1seO6pknSfKWT01iE0hcW0,Walma: Learning to See Memory Corruption in WebAssembly,1,6,False,False,Outside cohort,Cryptography
+4anMqIqHwSkqsOsG40CfsC,We Have All the Cards: Securing Agent Cards at the Operational Trust Boundary of the Agent2Agent Protocol,0,1,True,True,Security of agents,LLMs; Security evaluation; Multi-agent coordination
+4QJ6CFUi340A4FzWU8BDl5,When AI Investigators Cannot Trust Their Tools: Conflict-Aware Evidence Verification for Cyber Threat Investigation,-1,8,True,True,Both,LLMs; Agentic systems; Provenance & evidence
+77PLHqV7PXq5mQoQZTRAho,When Attackers Wait: Timing Sensitivity in CAGE-2 Defenders,-1,1,False,False,Other autonomous security,
+42eCRKlAwqS7QFzFIkq9iD,When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications,10,9,False,False,Outside cohort,Memory & retrieval; Web & browser security
+6SgTkDXdm5NZz6VbpbHiZ2,When Prompts Control Robots: Prompt Injection Attacks in Multi-Agent Robotic Systems,0,1,True,True,Security of agents,LLMs; Agentic systems; Vulnerability discovery; Prompt injection; Cyber-physical systems; Multi-agent coordination
+3I07YWQKuJOWZbPqnu6nNS,When You Click Submit: Characterizing Post-Submission Behaviors in Phishing Infrastructure,5,7,False,False,Outside cohort,Web & browser security; Threat intelligence
+7LNNC1FywNGNBCPsSTTgvN,Where Rules End and Judges Begin: Measuring the Judgment Boundary in Multi-Agent Systems Security,0,1,True,True,Security of agents,LLMs; Agentic systems; Multi-agent coordination
+6AoLFsAbUkzV9Nt5Oi823Z,WIP: Generating Multi-Host Provenance Graphs with LLM Agents,-1,5,True,False,Agents for cybersecurity,LLMs; Agentic systems; Intrusion detection; Provenance & evidence; Skills & supply chains
+5Dfmx6trhUTDx1tfg21X2n,WIP: State-Aware LLM Guidance for Robotic Vehicle Fuzzing,4,6,False,False,Outside cohort,LLMs; Vulnerability discovery; Cyber-physical systems
+77X9eTx8zSPrzyPc70zz40,zk-Mandate: Privacy-Preserving and Accountable Authorization for the Agentic Web,6,1,True,True,Security of agents,Agentic systems; Privacy; Access control & authorization; Tool use & MCP; Cryptography; Recovery & revocation

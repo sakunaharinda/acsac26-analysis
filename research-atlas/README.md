@@ -1,0 +1,64 @@
+# ACSAC Research Atlas
+
+A static, interactive research explorer with a separate Python analysis pipeline and a standalone readable report. It inherits the portfolio's Manrope typography, rose/plum palette, light/dark themes, and liquid-glass navigation.
+
+## Open locally
+
+From the proceedings directory:
+
+```sh
+python3 research-atlas/serve.py
+```
+
+Visit http://127.0.0.1:8891. No analysis dependencies are needed to explore the precomputed app. The local server also opens allow-listed source PDFs. Hosted copies use publisher DOI links instead of distributing the PDF collection.
+
+The standalone analysis is `dist/report.html`, also linked from the app. Read `analysis/pipeline.py` for the analysis code; `analysis/audit.py` owns CSV reconciliation, `analysis/research.json` contains cited research synthesis, and `analysis/embed.py` owns cached embeddings. There is no `analysis.py`.
+
+## Reproduce analysis
+
+Use Python 3.12 from the original proceedings directory, retaining its `pdfs/`, `assets/data/data.js`, and preserved original CSV.
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r research-atlas/requirements.txt
+.venv/bin/python research-atlas/analysis/sources.py
+.venv/bin/python research-atlas/analysis/extract_pdfs.py
+.venv/bin/python research-atlas/analysis/pipeline.py
+.venv/bin/python -m unittest discover -s research-atlas/tests -v
+```
+
+The first semantic run downloads `sentence-transformers/all-MiniLM-L6-v2`; weights and embeddings remain under `cache/`. Title/abstract chunks prevent truncating long documents. No API keys or cloud inference are required. PDF caches preserve per-page text and source hashes. Delete a specific PDF cache only when re-extraction is needed; source-content hashes invalidate changed PDFs automatically.
+
+## Source audit
+
+- All 213 original abstracts match the supplied PDFs after Unicode/formatting normalization.
+- Two printed titles and two author entries required corrections; title-page images were visually checked.
+- Conflicting publisher abstract variants were not substituted for PDF-backed content.
+- Keywords come from 162 printed keyword sections and 34 labeled publisher fallbacks. Seventeen papers lack supplied keywords. Legacy inferred topic labels remain in their own field and do not enter source-keyword counts.
+- The 24 remaining local PDFs are front/back matter rather than research papers.
+- `../ACSAC_2026_Papers.original.csv` preserves the exact original. The corrected source CSV and `dist/data/papers-verified.csv` are identical.
+- These checks establish fidelity to the supplied papers, not the truth of authors' research claims. Topic and cohort annotations remain interpretations.
+
+## Analysis
+
+Popularity counts distinct papers per term. Phrase-rule concepts may match background discussion and overlap; source-keyword counts use alias normalization. BERTopic compares three configurations and retains outliers. Ward clustering supplies broad semantic themes, with descriptive analyst labels reviewed from top phrases and representative papers. Original-space silhouettes and perturbation sensitivity are published; low separation cautions against treating clusters as definitive. An NMF baseline and full hierarchy are exported.
+
+Agentic AI and security-of-agents are separate scopes with overlapping application/security roles. Other autonomous systems are separate from the LLM-agent cohort. The Agents of Chaos SoK's 98-source corpus and attack/safeguard counts are explicitly separate from conference statistics. Its July 2026 cutoff is retained.
+
+The research agenda combines selected conference papers, nine primary online sources checked on 11 December 2026, and local research workbook/testbed inspection. External abstract-level checks and local limitations are explicit. No live testbed model calls or experiments were run.
+
+## Outputs
+
+- `dist/data/audit.json`: full before/after correction log and PDF exclusion accounting.
+- `dist/data/atlas.json`: per-paper data, cluster assignments, concept matches, evidence passages, configurations, versions, and research notes.
+- `dist/data/topics.csv`: paper-level topic/theme/scope export.
+- `dist/data/hierarchy.json`: full Ward dendrogram.
+- `dist/data/research.json`: source-linked research opportunities.
+- `dist/assets/wordcloud-{all,agentic,security}.png`: deterministic source-keyword clouds generated with Python WordCloud and the inherited Manrope font.
+- `dist/report.html`: readable standalone analysis with source links and a printable layout.
+
+Browser word clouds recompute deterministic non-overlapping phrase layouts for current filters. All assets are self-hosted; the interface has no runtime CDN dependency. Native controls, keyboard-accessible charts, dialogs, empty states, responsive layouts, reduced motion, and opaque glass fallback are supported.
+
+## Verification limits
+
+Seven source-integrity tests and simulated DOM integration checks pass. The loopback server and PDF/source routes return HTTP 200. The browser-control host was unavailable during this session, so desktop/mobile screenshots, real-browser layout, and accessibility behavior remain unverified. DOM tests mock canvas metrics and native dialogs and do not establish visual correctness.

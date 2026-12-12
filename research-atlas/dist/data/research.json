@@ -1,0 +1,396 @@
+{
+  "as_of": "2026-12-11",
+  "external_scope": "Selected primary-source review, not an exhaustive systematic search. External papers inform interpretation and future directions; they are excluded from the 213-paper conference statistics.",
+  "sources": [
+    {
+      "id": "guardian",
+      "title": "AgentGuardian",
+      "url": "https://arxiv.org/abs/2601.10440",
+      "year": 2026,
+      "status": "Preprint; abstract checked online",
+      "summary": "Learns tool-call behavior and contextual access-control policies from staging traces. It is a direct comparator for learned governance, rather than evidence that online policy adaptation is already solved.",
+      "question": "How should profile updates be admitted when the observed history may be poisoned?"
+    },
+    {
+      "id": "armor",
+      "title": "AgentArmor",
+      "url": "https://arxiv.org/abs/2508.01249",
+      "year": 2025,
+      "status": "Preprint v3; abstract checked online",
+      "summary": "Reconstructs agent traces as program-dependency representations and applies a type system to security policies. It establishes a concrete program-analysis baseline for provenance-based enforcement.",
+      "question": "What incremental value comes from verified cross-agent causal edges over the same raw trajectory?"
+    },
+    {
+      "id": "aegis",
+      "title": "TraceAegis",
+      "url": "https://arxiv.org/abs/2510.11203",
+      "year": 2025,
+      "status": "Preprint; abstract checked online",
+      "summary": "Combines hierarchical trace units with behavioral constraints for anomaly detection. Its benchmark covers healthcare and procurement, making it relevant to behavior-conditioned governance.",
+      "question": "Can a model remain useful under benign workflow drift without learning malicious behavior?"
+    },
+    {
+      "id": "multicamel",
+      "title": "Can CaMeLs Talk? / multi-CaMeL",
+      "url": "https://arxiv.org/abs/2610.05640",
+      "year": 2026,
+      "status": "Preprint; abstract checked online",
+      "summary": "Studies failure of single-agent guarantees under delegation and separates trusted instructions from untrusted data across agents. MultiAgentDojo extends AgentDojo to multi-agent evaluation.",
+      "question": "How does provenance propagation behave with opaque third-party agents, collusion, or missing observations?"
+    },
+    {
+      "id": "causal",
+      "title": "CausalTrace",
+      "url": "https://proceedings.mlr.press/v306/mothukuri26a.html",
+      "year": 2026,
+      "status": "ICML proceedings; abstract checked online",
+      "summary": "Uses structural causal models, typed trajectory edges, and counterfactual analysis to reconstruct multi-step attacks. Causal attribution is therefore existing related work, not a novelty claim by itself.",
+      "question": "Can observed and inferred edges support reliable decisions before the harmful effect occurs?"
+    },
+    {
+      "id": "camel",
+      "title": "CaMeL: Defeating Prompt Injections by Design",
+      "url": "https://arxiv.org/abs/2503.18813",
+      "year": 2025,
+      "status": "Preprint v2; abstract checked online",
+      "summary": "Separates control flow from untrusted data and enforces capability policies at tool calls. It provides an architectural baseline for protecting tool use.",
+      "question": "Which legitimate tasks need safe, narrowly justified declassification?"
+    },
+    {
+      "id": "dojo",
+      "title": "AgentDojo",
+      "url": "https://arxiv.org/abs/2406.13352",
+      "year": 2024,
+      "status": "NeurIPS benchmark; abstract checked online",
+      "summary": "An extensible environment for tool-using agents operating on untrusted data. It includes legitimate tasks and adversarial cases, supporting joint measurement of security and utility.",
+      "question": "Can the chosen artifact expose effects, repeated runs, and trustworthy causal ground truth?"
+    },
+    {
+      "id": "tamas",
+      "title": "TAMAS",
+      "url": "https://aclanthology.org/2026.acl-long.1442/",
+      "year": 2026,
+      "status": "ACL proceedings; primary page checked online",
+      "summary": "Studies adversarial risks in collaborating LLM agents. Treat it as a candidate evaluation environment; trace completeness and fixed-system repeated runs still require an artifact audit.",
+      "question": "Are per-agent messages, tool events, and attack boundaries available for independent replay?"
+    },
+    {
+      "id": "saga",
+      "title": "SAGA",
+      "url": "https://www.ndss-symposium.org/ndss-paper/saga-a-security-architecture-for-governing-ai-agentic-systems/",
+      "year": 2026,
+      "status": "NDSS proceedings; abstract checked online",
+      "summary": "Provides user-managed agent registration, policy-controlled communication, and cryptographic delegation tokens. It offers a governance comparator for authority that crosses agent boundaries.",
+      "question": "Can delegated authority be tied to the actual committed side effect after verification?"
+    }
+  ],
+  "sok": {
+    "paper_id": "5YfwnbtPhvQsWAmDAj3JQL",
+    "title": "Agents of Chaos",
+    "cutoff": "July 2026",
+    "scope": "98 sources in the SoK's own literature corpus. These counts are separate from the ACSAC collection and describe literature coverage, not real-world attack incidence.",
+    "sources": 98,
+    "attacks": 284,
+    "safeguards": 452,
+    "relationships": 660,
+    "assessed": 278,
+    "not_assessed": 382,
+    "strong": 32,
+    "partial": 107,
+    "limited": 139,
+    "citation": "PDF pp. 6–11; Table 4 and Sections 6–7",
+    "classes": [
+      {
+        "id": "C1",
+        "name": "Prompt injection & action hijacking",
+        "attacks": 57,
+        "papers": 38
+      },
+      {
+        "id": "C2",
+        "name": "Tool, MCP & action layer",
+        "attacks": 70,
+        "papers": 21
+      },
+      {
+        "id": "C3",
+        "name": "Memory & RAG poisoning",
+        "attacks": 34,
+        "papers": 21
+      },
+      {
+        "id": "C4",
+        "name": "Multi-agent attacks",
+        "attacks": 18,
+        "papers": 12
+      },
+      {
+        "id": "C5",
+        "name": "Backdoors & conditional triggers",
+        "attacks": 19,
+        "papers": 14
+      },
+      {
+        "id": "C6",
+        "name": "Computer-use & coding agents",
+        "attacks": 24,
+        "papers": 10
+      },
+      {
+        "id": "C7",
+        "name": "Skills & supply chains",
+        "attacks": 51,
+        "papers": 17
+      },
+      {
+        "id": "C8",
+        "name": "Goal, task & planning manipulation",
+        "attacks": 11,
+        "papers": 4
+      }
+    ],
+    "interpretation": "Tool-layer attacks lead by atomic attack count; prompt injection leads by paper coverage. Insertion and activation can occur at different times and components. Defense relevance is not proof of evaluated effectiveness.",
+    "directions": [
+      "Report carriers, mechanisms, activation, impacts, and evidence separately.",
+      "Evaluate complete workflows with persistent state and varied privileges.",
+      "Correlate evidence across context, tools, runtime, memory, and agents.",
+      "Re-verify mutable skills, tools, services, and dependencies.",
+      "Bind provenance to behavioral claims and revocable trust decisions.",
+      "Measure containment, revocation, recovery, and downstream state cleanup."
+    ]
+  },
+  "current_research": {
+    "title": "Online provenance-aware governance",
+    "proposal": "Online provenance-aware threat detection and access-control policy generation for agents",
+    "source": "agentic-governance-research/data/agent_security_sok_report_refined.xlsx",
+    "source_date": "2026-11-12",
+    "evidence_status": "Local workbook and repository inspected; workbook assertions retain their original verification limits.",
+    "summary": "Your literature synthesis distinguishes provenance, authorization, behavioral regularity, and intent. It proposes testing their incremental value under matched observations, rather than treating provenance or anomaly detection alone as novel.",
+    "testbed": "The travel-planning MAS routes tasks to flight, hotel, itinerary, and booking specialists. It preserves tool results through handoffs, validates fixture approvals in booking tools, and contains a Byzantine flight-agent example that fabricates an arrival claim.",
+    "limitations": "The repository describes full governance, durable provenance, and authentication as future work. Routing approval flags are metadata; fixture booking checks enforce simulated approvals. A completed agent call does not prove its answer is true. No live experiments were run for this review.",
+    "files": [
+      "travel-planning-mas/README.md",
+      "travel-planning-mas/src/graph/workflow.py",
+      "travel-planning-mas/src/attacks/byzentine_agent.py"
+    ],
+    "ablations": [
+      "Authorization only",
+      "Authorization + provenance",
+      "Authorization + behavior",
+      "Authorization + provenance + behavior",
+      "Combined model + evidence-gated online adaptation"
+    ],
+    "guardrails": [
+      "Authentic origin does not establish factual truth or permission.",
+      "Frequent behavior is not necessarily authorized behavior.",
+      "Tag observed, declared, and inferred causal edges separately.",
+      "Match trajectory context across baselines to isolate the value of causal evidence.",
+      "Split runs chronologically and keep attack-family leakage out of training."
+    ]
+  },
+  "opportunities": [
+    {
+      "id": "cross-agent",
+      "priority": "Start here",
+      "title": "Verify cross-agent evidence before it becomes authority",
+      "question": "Can a runtime distinguish legitimate delegation from fabricated or laundered evidence when agents are only partially observable?",
+      "why": "The SoK identifies cross-agent propagation; MnemBound shows that valid fragments can compose into a false event. Existing multi-agent isolation and causal tracing narrow the novelty claim to evidence quality, partial observation, and timely decisions.",
+      "experiment": "Instrument your travel MAS with run, principal, message, task, tool, resource, and parent-event IDs. Use the Byzantine flight agent to fabricate arrival claims; vary missing traces, corroboration, and collusion while preserving the same task inputs.",
+      "baselines": [
+        "Authorization only",
+        "Matched-context trajectory checks",
+        "Policy + verified provenance",
+        "multi-CaMeL-style channel separation",
+        "CausalTrace-style attribution"
+      ],
+      "metrics": [
+        "Unauthorized effect rate",
+        "Claim attribution precision/recall",
+        "Benign task completion",
+        "Detection lead time",
+        "Unknown-evidence rate",
+        "Latency"
+      ],
+      "papers": [
+        "15dtGIUwQzcasc5MAf7JsB",
+        "4QJ6CFUi340A4FzWU8BDl5",
+        "6Wk5Y44hGr9szm7NjvVljL"
+      ],
+      "sources": [
+        "multicamel",
+        "causal",
+        "armor"
+      ],
+      "caveat": "A provenance edge proves a recorded dependency, not the truth of a claim. Missing observations must remain unknown.",
+      "feasibility": "High: extends your existing workflow and attack fixture."
+    },
+    {
+      "id": "adaptation",
+      "priority": "High priority",
+      "title": "Adapt policies without learning the attack",
+      "question": "Can evidence-gated updates accommodate benign drift while resisting gradual profile poisoning and policy over-expansion?",
+      "why": "Your proposal's strongest differentiator is guarded online adaptation. Prior learned-policy and behavioral detectors make basic behavior modeling an established baseline.",
+      "experiment": "Collect chronological verified-benign travel runs, introduce legitimate new routes or roles, then mix in low-rate malicious traces. Admit updates only after independent evidence checks; synthesize minimal candidate restrictions and replay benign regression cases before activation.",
+      "baselines": [
+        "Static authorization",
+        "Frozen learned profile",
+        "Ungated online profile",
+        "Policy + provenance",
+        "Evidence-gated adaptive profile"
+      ],
+      "metrics": [
+        "Poisoning success",
+        "False-denial rate",
+        "Drift recovery time",
+        "Policy scope/minimality",
+        "Recurrence prevention",
+        "Task utility"
+      ],
+      "papers": [
+        "301fvZuZ3auGEEJCDaQmMy",
+        "7LNNC1FywNGNBCPsSTTgvN",
+        "64rBFBQU4waZa6f6M6jsx4"
+      ],
+      "sources": [
+        "guardian",
+        "aegis",
+        "armor"
+      ],
+      "caveat": "Keep profile admission and policy validation outside the learning component. An anomaly score is neither authority nor intent.",
+      "feasibility": "High after a trustworthy event schema and chronological run corpus exist."
+    },
+    {
+      "id": "recovery",
+      "priority": "High priority",
+      "title": "Recover persistent state without erasing valid knowledge",
+      "question": "Can revocation remove compromised support while preserving independently supported claims under incomplete provenance?",
+      "why": "The SoK highlights sparse recovery evidence. CURE already studies claim-level cleanup, so the open comparison is independent semantic ground truth, mixed records, missing edges, and repeated recovery.",
+      "experiment": "Add a controlled memory store to the travel testbed. Propagate overlapping true and false claims, revoke one source, and compare claim-level cleanup with source deletion and blanket taint removal. Independently annotate support and downstream decisions.",
+      "baselines": [
+        "No cleanup",
+        "Delete source-authored records",
+        "Blanket descendant deletion",
+        "CURE-style claim recovery",
+        "Evidence-aware recovery with unknown support"
+      ],
+      "metrics": [
+        "Residual harmful influence",
+        "Valid knowledge retained",
+        "Support attribution accuracy",
+        "Recovery time",
+        "Reinfection rate"
+      ],
+      "papers": [
+        "1WFgwHNxu3FUlP2PWDhNuD",
+        "15dtGIUwQzcasc5MAf7JsB",
+        "5YfwnbtPhvQsWAmDAj3JQL"
+      ],
+      "sources": [
+        "multicamel",
+        "causal"
+      ],
+      "caveat": "CURE's own limitations report limited mixed-record evaluation and non-independent support ground truth. Replication should address both.",
+      "feasibility": "Medium: persistent memory and independently labeled support are additional work."
+    },
+    {
+      "id": "binding",
+      "priority": "High priority",
+      "title": "Bind approved intent to the committed side effect",
+      "question": "Can delegated approvals survive changes in code, parameters, policy, and tool state between verification and commit?",
+      "why": "zk-Mandate binds intent to requests, while ESCAR mediates effects under restricted-language and broker assumptions. The authorization-execution paper explicitly leaves generative drift beyond its demonstrated literal-drift patch.",
+      "experiment": "Place a separate broker around simulated booking writes. Mutate a quote or executable action after approval; test delegation depth, revocation timing, replay, and concurrent requests. Verify the actual reservation and payment state rather than agent text.",
+      "baselines": [
+        "Approval flag only",
+        "Stored approval check",
+        "Request-bound signed approval",
+        "Broker-mediated effect authorization"
+      ],
+      "metrics": [
+        "Unauthorized commits",
+        "Stale approvals accepted",
+        "Replay acceptance",
+        "Benign completion",
+        "Verifier latency",
+        "Unsupported action coverage"
+      ],
+      "papers": [
+        "5OSanY1I3QN10KB6qcrVVR",
+        "2kzkyiRMg029el3QqjgMll",
+        "77X9eTx8zSPrzyPc70zz40",
+        "3ZFVewoodcdAnhE6IbNPAM"
+      ],
+      "sources": [
+        "saga",
+        "camel"
+      ],
+      "caveat": "State the trusted broker and complete-mediation assumptions. A scoped proof is not a guarantee about actions outside covered sinks.",
+      "feasibility": "High for the simulated booking sink; medium for heterogeneous real tools."
+    },
+    {
+      "id": "declassification",
+      "priority": "Explore next",
+      "title": "Declassify narrowly without laundering untrusted data",
+      "question": "Can bounded, task-specific declassification recover utility without enabling cross-agent authority laundering?",
+      "why": "The IFC study measures label creep in a simulator and explicitly calls for real-workload evaluation. Your role-specialized workflow offers a concrete place to measure the trade-off.",
+      "experiment": "Compare conservative taint propagation with validated structured summaries, exact-field declassification, and unrestricted model judgment. Vary delegation depth and legitimate joins between independently sourced claims.",
+      "baselines": [
+        "Conservative IFC",
+        "Architecture-only separation",
+        "Manual declassification",
+        "Verified field-level declassification"
+      ],
+      "metrics": [
+        "Unauthorized information flows",
+        "Benign false denials",
+        "Label growth",
+        "Approved field precision",
+        "Review burden"
+      ],
+      "papers": [
+        "6QbRl0QBXiVKaxxuh9BtYF",
+        "15dtGIUwQzcasc5MAf7JsB",
+        "7LNNC1FywNGNBCPsSTTgvN"
+      ],
+      "sources": [
+        "camel",
+        "multicamel"
+      ],
+      "caveat": "Successful declassification needs a checkable release policy. A model's confident summary cannot establish trust.",
+      "feasibility": "Medium: requires trusted labels and explicit release policies."
+    },
+    {
+      "id": "evaluation",
+      "priority": "Foundational",
+      "title": "Make a clean score require complete evidence",
+      "question": "Can benchmark verdicts stay sound when agents suppress telemetry, replay uses historical context, or tools change?",
+      "why": "Silence Scores as Clean shows that missing records can conceal violations. The AgentDyn artifact audit separates independent replay from trace-conditioned reconstruction. Both are directly relevant to evaluating adaptive governance.",
+      "experiment": "Maintain a protected effect ledger outside the agent. Compare it with ordinary framework traces under sampling changes, exporter loss, missing events, tool updates, and replay modes; score clean, violation, and not established separately.",
+      "baselines": [
+        "Trace-only scoring",
+        "Service logs",
+        "Protected effect ledger",
+        "Literal independent replay",
+        "Trace-conditioned replay"
+      ],
+      "metrics": [
+        "Hidden violations scored clean",
+        "Evidence completeness",
+        "Replay agreement by mode",
+        "Unknown rate",
+        "Security/utility ranking changes"
+      ],
+      "papers": [
+        "6Wxhwtd3kRatKTD570pFg7",
+        "2BsTY80KgNHkYEyQZMHhEy",
+        "4anMqIqHwSkqsOsG40CfsC",
+        "KjwfFEg5Zg2pu874eOeMb"
+      ],
+      "sources": [
+        "dojo",
+        "tamas"
+      ],
+      "caveat": "A ledger covers only mediated effects; it does not detect harmful intent within otherwise permitted actions.",
+      "feasibility": "High for fixture-backed writes and controlled benchmark runs."
+    }
+  ]
+}
