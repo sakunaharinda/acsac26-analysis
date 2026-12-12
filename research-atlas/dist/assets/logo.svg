@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>Research Atlas — papers connected to themes</title>
+  <style>@media(prefers-color-scheme:dark){:root{stroke:#fda4af}.node{fill:#fda4af}}</style>
+  <path d="M11 3h7l5 5v9H11V3Zm7 0v5h5M16 17v4M7 25v-4h18v4"/>
+  <circle class="node" cx="7" cy="27" r="3" fill="#9f1239" stroke="none"/>
+  <circle class="node" cx="25" cy="27" r="3" fill="#9f1239" stroke="none"/>
+</svg>

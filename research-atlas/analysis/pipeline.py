@@ -219,7 +219,7 @@ def run():
     lookup={p['id']:p for p in papers}
     def cite(id):
         p=lookup[id];return e(p["title"])
-    report=['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>ACSAC 2026 — Analysis report</title><script src="theme.js"></script><link rel="stylesheet" href="style.css"><main><section class="intro"><div><h1>ACSAC 2026<br><span>Research analysis</span></h1><p>Verified proceedings, agentic AI, and a research agenda · 11 December 2026</p></div><a href="index.html">Open interactive atlas</a></section>']
+    report=['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><title>ACSAC 2026 — Analysis report</title><script src="theme.js"></script><link rel="stylesheet" href="style.css"><main><section class="intro"><div><h1>ACSAC 2026<br><span>Research analysis</span></h1><p>Verified proceedings, agentic AI, and a research agenda · 11 December 2026</p></div><a href="index.html">Open interactive atlas</a></section>']
     report.append(f'<section class="reading"><h2>Popular concepts and source keywords</h2><p>Concepts are phrase matches in title/abstract, including contextual mentions. Each paper counts once per concept. Source keywords use printed keyword sections where available and explicitly labeled publisher fallbacks.</p><ul>')
     report.extend(f'<li>{e(term)}: {count}/{len(papers)} papers ({100*count/len(papers):.1f}%).</li>' for term,count in counts.most_common(10))
     report.append('</ul><p>Most frequent normalized source keywords: '+e('; '.join(f'{k} ({v})' for k,v in keyword_counts.most_common(10)))+'.</p><h2>Topic structure</h2>')
@@ -236,9 +236,12 @@ def run():
     report.append('<section class="section reading"><h2>External context and provenance</h2><p>'+e(research['external_scope'])+'</p>')
     report.extend(f'<p>{e(s["title"])} ({s["year"]}; {e(s["status"])}). {e(s["summary"])}</p>' for s in research['sources'])
     report.append('<p>Current research source: <code>'+e(research['current_research']['source'])+'</code>; sheets Research Synthesis, Dataset Fitness, and Research Audit &amp; Priorities. Repository sources: README, workflow.py, and byzentine_agent.py in travel-planning-mas. Local sources were inspected; no live model experiments were run.</p><p>Detailed configuration, library versions, scope rules, input fingerprints, and per-paper evidence are included in <a href="data/atlas.json">analysis JSON</a> and the separate Python analysis module.</p></section><footer>ACSAC Research Atlas · Source-checked research notes</footer></main></html>')
+    ico_version=hashlib.sha256((APP/'dist/assets/favicon.ico').read_bytes()).hexdigest()[:12]
+    apple_version=hashlib.sha256((APP/'dist/assets/apple-touch-icon.png').read_bytes()).hexdigest()[:12]
+    favicon_version=hashlib.sha256((APP/'dist/assets/favicon.svg').read_bytes()).hexdigest()[:12]
     theme_version=hashlib.sha256((APP/'dist/theme.js').read_bytes()).hexdigest()[:12]
     stylesheet_version=hashlib.sha256((APP/'dist/style.css').read_bytes()).hexdigest()[:12]
-    (APP/'dist/report.html').write_text(''.join(report).replace('href="style.css"',f'href="style.css?v={stylesheet_version}"').replace('src="theme.js"',f'src="theme.js?v={theme_version}"'))
+    (APP/'dist/report.html').write_text(''.join(report).replace('href="style.css"',f'href="style.css?v={stylesheet_version}"').replace('src="theme.js"',f'src="theme.js?v={theme_version}"').replace('href="assets/favicon.svg"',f'href="assets/favicon.svg?v={favicon_version}"').replace('href="assets/favicon.ico"',f'href="assets/favicon.ico?v={ico_version}"').replace('href="assets/apple-touch-icon.png"',f'href="assets/apple-touch-icon.png?v={apple_version}"'))
     print(json.dumps({'papers':len(papers),'agentic':sum(p['agentic'] for p in papers),'agent_security':sum(p['agent_security'] for p in papers),'topics':topics,'themes':themes,'hierarchy':output['hierarchy_method']},indent=2),flush=True)
 
 

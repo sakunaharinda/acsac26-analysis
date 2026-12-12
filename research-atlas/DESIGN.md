@@ -8,6 +8,8 @@ This is an operating and reading tool for paper review. Use compact factual view
 
 Navigation retains the portfolio's glass material in a compact 64px header. Narrow screens use an explicit collapsible menu. Forms use 44px controls, consistent 8px radii, visible focus, and clear selection/reset behavior. The main reading body is 16px; captions and secondary roles stay readable and may wrap.
 
+The Research Atlas mark is a folded paper branching into two theme nodes. It connects the paper collection to the topic hierarchy. The header uses the palette's accent; the matching favicon uses white geometry on a solid rose tile. Keep the geometry flat and consistent, with no decorative effects.
+
 ## Selection contract
 
 Explicit collection, focus, search, concept, keyword, and cluster filters intersect. View-level agentic/security cohorts remain separate from explicit focus. The result summary, charts, selected theme representatives, paper list, and export share the same selection. Theme actions use data-theme-id, distinct from the root color-mode data-theme attribute. A reset cancels pending search, clears the selection, and returns pagination to the first page.
