@@ -64,7 +64,7 @@ def category_report(papers):
     return ('<div id="research-categories"><h2>Workbook research categories</h2>'
             '<p>Scope, profiling basis, and output categories are adapted from the research workbook. '
             'Counts cover title/abstract discussion in the LLM-agent cohort; categories overlap and '
-            'do not imply an implemented defense. Unmatched papers remain unclassified.</p><ul>'
+            'do not imply an implemented defense.</p><ul>'
             + ''.join(f'<li>{escape(label)}: {count} papers.</li>'
                       for label, count in sorted(counts.items(), key=lambda item: -item[1]))
             + '</ul></div>')

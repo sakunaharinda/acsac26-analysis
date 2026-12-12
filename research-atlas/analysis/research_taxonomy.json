@@ -29,7 +29,7 @@
       ]
     }
   },
-  "method": "Overlapping phrase-rule coverage in source-checked titles and abstracts of the LLM-agent cohort. Discussion, comparisons, and limitations may match; labels do not establish an implemented or effective mechanism. Unmatched work stays unclassified.",
+  "method": "Overlapping phrase-rule coverage in source-checked titles and abstracts of the LLM-agent cohort. Discussion, comparisons, and limitations may match; labels do not establish an implemented or effective mechanism. Only matching categories are assigned.",
   "normalization": "Scope Both expands to Governance and Provenance. Profiling Both expands to Behavioral Profile and Provenance Lineage. Provenance graph is capitalized; Attak detection is corrected to Attack Detection. Original source values are retained.",
   "categories": [
     {
