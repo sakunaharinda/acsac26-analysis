@@ -7,7 +7,7 @@
   <meta name="description" content="Explore verified ACSAC 2026 papers, topic clusters, and agentic AI security research directions.">
   <title>ACSAC Research Atlas</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <script>try{const t=localStorage.getItem('atlas-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
+  <script src="theme.js?v=bcc66ff94568"></script>
   <link rel="stylesheet" href="style.css?v=9cb817cc9556">
 </head>
 <body>
@@ -18,7 +18,7 @@
     <nav aria-label="Analysis views" id="nav">
       <a href="#overview">Overview</a><a href="#themes">Themes</a><a href="#agentic">Agentic AI</a><a href="#security">Agent security</a><a href="#directions">Research agenda</a><a href="#papers">Papers</a>
     </nav>
-    <button id="theme-toggle" class="icon-button" aria-label="Switch color theme" title="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5 8.5 8.5 0 1 0 20.5 13.2Z"/></svg></button>
+    <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to dark theme" title="Switch to dark theme"><svg data-icon="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5 8.5 8.5 0 1 0 20.5 13.2Z"/></svg></button>
   </header>
   <main id="main" tabindex="-1">
     <div id="loading" class="loading"><h1>Opening the research atlas…</h1><p>Loading verified papers and analysis.</p></div>
@@ -32,6 +32,6 @@
       <footer><span>ACSAC Research Atlas · Main conference & workshops · 2026</span><div><a href="#method">Methods</a><a href="report.html" target="_blank">Analysis report</a><a href="data/papers-verified.csv" download>Download CSV</a></div></footer>
     </div>
   </main>
-  <script type="module" src="app.js?v=607a1526a48e"></script>
+  <script type="module" src="app.js?v=512539d3d1e2"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
   "name": "acsac-research-atlas",
   "private": true,
   "scripts": {
-    "test": "node tests/dom-smoke.cjs",
+    "test": "node tests/theme.cjs && node tests/dom-smoke.cjs",
     "test:hosted": "ATLAS_TEST_URL=https://sakunah.com/acsac26/ node tests/dom-smoke.cjs"
   },
   "devDependencies": {

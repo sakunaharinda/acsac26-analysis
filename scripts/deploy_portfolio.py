@@ -28,7 +28,7 @@ def digest(path):
 
 def deploy(publish=False, checkout=None):
     source = ROOT / 'research-atlas/dist'
-    required = ['index.html', 'style.css', 'app.js', 'report.html', 'data/atlas.json']
+    required = ['index.html', 'style.css', 'app.js', 'theme.js', 'report.html', 'data/atlas.json']
     for name in required:
         if not (source/name).is_file():
             raise RuntimeError(f'Missing build output: {name}')

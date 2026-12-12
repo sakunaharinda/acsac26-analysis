@@ -192,7 +192,5 @@ document.addEventListener('keydown', event => {
     $('#nav-toggle').focus();
   }
 });
-$('#theme-toggle').addEventListener('click',()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('atlas-theme',t)}catch{}$('#theme-toggle').setAttribute('aria-label',`Switch to ${t==='dark'?'light':'dark'} theme`);});
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change',e=>{try{if(!localStorage.getItem('atlas-theme'))document.documentElement.dataset.theme=e.matches?'dark':'light'}catch{}});
 $('#venue').addEventListener('change',e=>{state.venue=e.target.value;offset=0;render()});$('#scope').addEventListener('change',e=>{state.scope=e.target.value;offset=0;render()});let searchTimer;$('#search').addEventListener('input',e=>{state.search=e.target.value;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{offset=0;render()},180)});$('#reset').addEventListener('click',clearFilters);$('#export-filtered').addEventListener('click',downloadSelection);window.addEventListener('hashchange',()=>{if(D)navigate()});
 try{const response=await fetch('data/atlas.json');if(!response.ok)throw Error('Analysis data returned '+response.status);D=await response.json();await document.fonts.ready;$('#loading').hidden=true;$('#app').hidden=false;navigate();}catch(e){$('#loading').innerHTML=`<h1>Research data could not load</h1><p>Check your connection and reload the page.</p><button class="button" onclick="location.reload()">Reload</button>`;}

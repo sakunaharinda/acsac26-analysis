@@ -29,6 +29,8 @@ const click=selector=>{const node=w.document.querySelector(selector);assert(node
 const tick=()=>new Promise(r=>setTimeout(r,15));
 
 (async()=>{
+ w.eval(fs.readFileSync(path.join(app,'dist/theme.js'),'utf8'));
+ await tick();
  const source=fs.readFileSync(path.join(app,'dist/app.js'),'utf8');
  await w.eval('(async()=>{'+source+'\nwindow.__atlasTest={state,filtered,render,navigate,clearFilters};})()');
  const t=w.__atlasTest;
