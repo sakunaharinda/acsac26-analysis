@@ -41,6 +41,8 @@ The existing portfolio palette, typeface, real data, and glass navigation were w
 
 Color mode stays in `data-theme`; semantic actions use `data-theme-id` and `data-topic-id`. Selection actions validate numeric IDs, including topic zero and outlier topic minus one.
 
+Cluster filters also validate existing state before selecting papers. Non-numeric, non-finite, and unknown theme/topic IDs are cleared automatically, preventing a `Theme NaN` chip from hiding the collection. Malformed action attributes, including empty values that JavaScript would otherwise coerce to zero, are ignored.
+
 The light/dark control now runs independently of the analysis module. Its sun/moon icon, action label, tooltip, and browser chrome color follow the applied palette. Valid saved preferences apply before the stylesheet loads; system changes apply only without a manual choice. The report uses the same preference. A manual choice also lasts for the current page when browser storage is unavailable.
 
 Explicit filters intersect with the current view's scope. The Agentic AI view remains within its 52-paper cohort; Agentic AI security remains within its 40-paper cohort. Changing focus does not navigate away. Opening the matching paper list carries the view cohort; selecting the Papers navigation item opens the general paper index with explicit filters retained.

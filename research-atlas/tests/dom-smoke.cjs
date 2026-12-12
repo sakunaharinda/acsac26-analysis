@@ -35,6 +35,25 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  await w.eval('(async()=>{'+source+'\nwindow.__atlasTest={state,filtered,render,navigate,clearFilters};})()');
  const t=w.__atlasTest;
  assert.equal(t.filtered().length,213);
+ // Invalid cluster state must recover, rather than show a "Theme NaN" chip
+ // and silently exclude every paper.
+ for(const key of ['theme','topic']){
+  for(const value of [NaN,Infinity,-Infinity,99999,'dark','0','',undefined]){
+   t.state[key]=value;t.render();
+   assert.equal(t.state[key],null,`Invalid ${key} state was retained: ${String(value)}`);
+   assert.equal(t.filtered().length,213,'Invalid cluster state hid the corpus');
+   assert(!/\b(?:Theme|Topic)\s+(?:NaN|Infinity|undefined)/.test(w.document.querySelector('#active-filters').textContent));
+  }
+ }
+ for(const attribute of ['data-theme-id','data-topic-id']){
+  const invalid=w.document.createElement('button');w.document.body.append(invalid);
+  for(const value of ['NaN','dark','',' ','Infinity','99999','0.5','0x0']){
+   invalid.setAttribute(attribute,value);invalid.click();
+   assert.equal(t.state.theme,null);assert.equal(t.state.topic,null);
+   assert.equal(t.filtered().length,213,'Malformed cluster action changed the selection');
+  }
+  invalid.remove();
+ }
  assert.match(w.document.querySelector('#result-count').textContent,/213 of 213/);
  // Real clicks on ordinary UI must never become semantic theme selections.
  // Color mode is stored on <html data-theme>, outside chart-filter actions.

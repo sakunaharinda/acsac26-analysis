@@ -30,7 +30,21 @@ function normalizeSearch(value) {
   return String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[-\u2010-\u2015]/g, ' ').toLowerCase().replace(/\s+/g, ' ').trim();
 }
+function validClusterId(value, clusters) {
+  return Number.isSafeInteger(value) && clusters.some(cluster => cluster.id === value);
+}
+function sanitizeClusterFilters() {
+  for (const [key, clusters] of [['theme', D.themes], ['topic', D.topics]]) {
+    if (state[key] !== null && !validClusterId(state[key], clusters)) state[key] = null;
+  }
+}
+function toggleCluster(key, raw, clusters) {
+  if (!/^-?\d+$/.test(raw)) return;
+  const id = Number(raw);
+  if (validClusterId(id, clusters)) state[key] = state[key] === id ? null : id;
+}
 function filtered() {
+  sanitizeClusterFilters();
   const words = normalizeSearch(state.search).split(' ').filter(Boolean);
   return D.papers.filter(p => {
     if (state.venue !== 'all' && p.venue !== state.venue) return false;
@@ -161,8 +175,8 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-conc
  if(b.dataset.cloudmode){cloudMode=b.dataset.cloudmode;render();return;}
  if(b.dataset.concept)state.concept=state.concept===b.dataset.concept?'':b.dataset.concept;
  if(b.dataset.keyword)state.keyword=state.keyword===b.dataset.keyword?'':b.dataset.keyword;
- if(b.dataset.themeId!==undefined){const id=Number(b.dataset.themeId);if(Number.isInteger(id)&&D.themes.some(t=>t.id===id))state.theme=state.theme===id?null:id;}
- if(b.dataset.topicId!==undefined){const id=Number(b.dataset.topicId);if(Number.isInteger(id)&&D.topics.some(t=>t.id===id))state.topic=state.topic===id?null:id;}
+ if(b.dataset.themeId!==undefined)toggleCluster('theme',b.dataset.themeId,D.themes);
+ if(b.dataset.topicId!==undefined)toggleCluster('topic',b.dataset.topicId,D.topics);
  if(b.dataset.clear)state[b.dataset.clear]=['theme','topic'].includes(b.dataset.clear)?null:b.dataset.clear==='context'?'all':'';
  if(b.dataset.intersection){const [a,c]=b.dataset.intersection.split('|');state.concept=a;state.co_concept=c;}
  offset=0;render();
