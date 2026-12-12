@@ -10,6 +10,11 @@ const testURL=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8891/';
 const basePath=new URL(testURL).pathname;
 const dom=new JSDOM(html,{url:testURL,runScripts:'outside-only',pretendToBeVisual:true});
 const w=dom.window;
+w.document.documentElement.dataset.theme='light';
+const style=w.document.createElement('style');
+style.textContent=fs.readFileSync(path.join(app,'dist/style.css'),'utf8');
+w.document.head.append(style);
+assert(style.sheet&&style.sheet.cssRules.length>40,'The stylesheet did not parse');
 w.matchMedia=()=>({matches:false,addEventListener(){}});
 w.scrollTo=()=>{};
 Object.defineProperty(w.document,'fonts',{value:{ready:Promise.resolve()}});
@@ -17,6 +22,11 @@ w.HTMLCanvasElement.prototype.getContext=function(){return {font:'',measureText(
 w.HTMLDialogElement.prototype.showModal=function(){this.open=true};
 w.HTMLDialogElement.prototype.close=function(){this.open=false};
 w.fetch=async url=>{const resolved=new URL(url,w.location.href);assert(resolved.pathname.startsWith(basePath),'Fetch escaped deployment base path');const relative=resolved.pathname.slice(basePath.length);return {ok:true,status:200,json:async()=>JSON.parse(fs.readFileSync(path.join(app,'dist',relative),'utf8'))}};
+let downloadedBlob;
+w.URL.createObjectURL=blob=>{downloadedBlob=blob;return 'blob:atlas-selection'};
+w.URL.revokeObjectURL=()=>{};
+const nativeAnchorClick=w.HTMLAnchorElement.prototype.click;
+w.HTMLAnchorElement.prototype.click=function(){if(!this.download)nativeAnchorClick.call(this)};
 const click=selector=>{const node=w.document.querySelector(selector);assert(node,selector);node.dispatchEvent(new w.MouseEvent('click',{bubbles:true}));};
 const tick=()=>new Promise(r=>setTimeout(r,15));
 
@@ -26,6 +36,18 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  const t=w.__atlasTest;
  assert.equal(t.filtered().length,213);
  assert.match(w.document.querySelector('#result-count').textContent,/213 of 213/);
+ // Real clicks on ordinary UI must never become semantic theme selections.
+ // Color mode is stored on <html data-theme>, outside chart-filter actions.
+ for(const selector of ['#search','#venue','.intro','#reset']){
+  click(selector);
+  assert.equal(t.filtered().length,213,`Ordinary click changed the collection: ${selector}`);
+ }
+ click('#theme-toggle');assert.equal(t.filtered().length,213,'Color mode changed the paper selection');
+ click('#theme-toggle');assert.equal(t.filtered().length,213);
+ click('#nav-toggle');assert.equal(w.document.querySelector('#nav-toggle').getAttribute('aria-expanded'),'true');
+ assert.equal(t.filtered().length,213,'Navigation toggle changed filters');
+ w.document.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+ assert.equal(w.document.querySelector('#nav-toggle').getAttribute('aria-expanded'),'false');
  assert(w.document.querySelector('#cloud [data-keyword="large language models"]'));
  assert.match(w.document.querySelector('#cloud [data-keyword="large language models"]').textContent,/large language models/);
  click('[data-concept="LLMs"]');assert.equal(t.filtered().length,67);
@@ -33,16 +55,53 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  const venue=w.document.querySelector('#venue');venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));assert.equal(t.filtered().length,98);
  t.clearFilters();
  w.location.hash='agentic';await tick();assert.equal(t.filtered().length,52);
+ const focus=w.document.querySelector('#scope');
+ click('#scope');focus.value='application';focus.dispatchEvent(new w.Event('change'));
+ assert.equal(w.location.hash,'#agentic','Changing focus unexpectedly navigated away');
+ assert.equal(t.filtered().length,17,'Focus did not intersect the agentic view');
+ focus.value='all';focus.dispatchEvent(new w.Event('change'));
+ assert.equal(t.filtered().length,52,'Clearing focus escaped the agentic cohort');
+ w.location.hash='overview';await tick();assert.equal(t.filtered().length,213,'Implicit agentic scope leaked into overview');
  w.location.hash='security';await tick();assert.equal(t.filtered().length,40);
+ click('#venue');venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
+ assert.equal(t.filtered().length,12);
+ click('[data-open-selection]');await tick();
+ assert.equal(w.location.hash,'#papers');
+ assert.equal(t.filtered().length,12,'Paper list lost the selected view cohort');
+ click('#nav a[href="#papers"]');await tick();
+ assert.equal(t.filtered().length,98,'Paper navigation did not clear the implicit cohort');
+ assert.match(w.document.querySelector('#result-count').textContent,/98 of 213/,'Same-page navigation left stale counts');
+ click('#reset');assert.equal(t.filtered().length,213,'Reset did not clear the carried cohort');
  w.location.hash='themes';await tick();t.clearFilters();
  assert.equal(w.document.querySelectorAll('#map circle').length,213);
- click('[data-theme="0"]');assert.equal(t.filtered().length,22);assert(w.document.querySelector('[data-clear="theme"]'));
+ venue.value='Main conference';venue.dispatchEvent(new w.Event('change'));
+ assert.equal(w.document.querySelectorAll('#map circle').length,98);
+ const selectedIds=new Set(t.filtered().map(p=>p.id));
+ for(const node of w.document.querySelectorAll('.theme-list [data-paper]')){
+  assert(selectedIds.has(node.dataset.paper),'Theme representative escaped the collection filter');
+ }
+ click('#reset');
+ click('[data-theme-id="0"]');assert.equal(t.filtered().length,22);assert(w.document.querySelector('[data-clear="theme"]'));
  click('[data-clear="theme"]');assert.equal(t.filtered().length,213);
+ click('[data-topic-id="0"]');assert.equal(t.filtered().length,43);
+ assert(w.document.querySelector('[data-clear="topic"]'),'Topic zero has no clear control');
+ click('[data-clear="topic"]');assert.equal(t.filtered().length,213);
+ click('[data-topic-id="-1"]');assert.equal(t.filtered().length,41);
+ click('[data-clear="topic"]');assert.equal(t.filtered().length,213);
  w.location.hash='overview';await tick();
  click('[data-intersection="LLMs|Security evaluation"]');
  const expected=t.filtered().length;assert(expected>0&&expected<67);
  assert(t.filtered().every(p=>p.concepts.includes('LLMs')&&p.concepts.includes('Security evaluation')));
+ const exportedCount=t.filtered().length;
+ click('#export-filtered');assert(downloadedBlob,'Selection export was not generated');
+ const csv=await new Promise((resolve,reject)=>{const reader=new w.FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsText(downloadedBlob)});
+ assert.equal(csv.trim().split(/\r?\n/).length,exportedCount+1,'Export does not match the filtered paper count');
  t.clearFilters();
+ const rootTheme=w.document.documentElement.dataset.theme;
+ for(const selector of ['#search','#venue','#scope','#page-title','#reset']){
+  click(selector);assert.equal(t.filtered().length,213,`Click affected filtering: ${selector}`);
+ }
+ assert.equal(w.document.documentElement.dataset.theme,rootTheme);
  const paperId='5YfwnbtPhvQsWAmDAj3JQL';
  // Paper dialogs also work from evidence links outside the visible paper list.
  w.location.hash='security';await tick();click(`[data-paper="${paperId}"]`);
@@ -59,9 +118,17 @@ const tick=()=>new Promise(r=>setTimeout(r,15));
  w.location.hash='papers';await tick();t.clearFilters();
  const search=w.document.querySelector('#search');search.value='zzzz_no_such_paper';search.dispatchEvent(new w.Event('input'));await new Promise(r=>setTimeout(r,210));assert.equal(t.filtered().length,0);assert(w.document.querySelector('.empty'));
  t.clearFilters();click('[data-next]');assert.match(w.document.querySelector('.pagination').textContent,/16–30 of 213/);
+ search.value='  simic  ';search.dispatchEvent(new w.Event('input'));await new Promise(r=>setTimeout(r,210));
+ assert.equal(t.filtered().length,1,'Search did not normalize diacritics and whitespace');
+ assert.match(t.filtered()[0].title,/Automated CTI Labeling/);
+ click('#reset');assert.equal(t.filtered().length,213);
+ assert.match(w.document.querySelector('.pagination').textContent,/1–15 of 213/,'Reset retained old pagination');
+ // Reset must cancel a pending search update rather than restoring stale text.
+ search.value='no_such_paper';search.dispatchEvent(new w.Event('input'));click('#reset');
+ await new Promise(r=>setTimeout(r,210));assert.equal(t.filtered().length,213);
  click('#theme-toggle');assert.equal(w.document.documentElement.dataset.theme,'dark');
  console.log('URL:',testURL);
- console.log('DOM checks passed: filters, intersections, cohorts, map, zero-ID chips, dialogs, six directions, audit, methods, empty states, pagination, theme.');
+ console.log('DOM checks passed: ordinary clicks, color/semantic theme separation, filter intersections, view scope, selection handoff, exported rows, theme representatives, normalized search, reset, menu state, dialogs, numeric topic IDs, and pagination.');
  console.log('Scope: simulated DOM only; layout, canvas typography, and real-browser accessibility were not verified.');
  w.close();
 })().catch(error=>{console.error(error);process.exitCode=1;w.close()});

@@ -62,3 +62,7 @@ Browser word clouds recompute deterministic non-overlapping phrase layouts for c
 ## Verification limits
 
 Seven source-integrity tests and simulated DOM integration checks pass. The loopback server and PDF/source routes return HTTP 200. The browser-control host was unavailable during this session, so desktop/mobile screenshots, real-browser layout, and accessibility behavior remain unverified. DOM tests mock canvas metrics and native dialogs and do not establish visual correctness.
+
+## Interface regression checks
+
+Install the development dependency with `npm install` inside `research-atlas`, then run `npm test` and `npm run test:hosted`. The simulated DOM suite covers actual click propagation (including the root color-theme collision), collection/focus intersections, view-scope boundaries, matching paper-list handoff, resets, numeric topic IDs, search normalization, menu state, dialogs, and pagination. It does not replace a browser visual review. See [UNSLOP.md](UNSLOP.md) for the approved refinement and its verification limits.

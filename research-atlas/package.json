@@ -1,0 +1,14 @@
+{
+  "name": "acsac-research-atlas",
+  "private": true,
+  "scripts": {
+    "test": "node tests/dom-smoke.cjs",
+    "test:hosted": "ATLAS_TEST_URL=https://sakunah.com/acsac26/ node tests/dom-smoke.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.2.0"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  }
+}
